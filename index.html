@@ -4,288 +4,298 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rebeca Sánchez - Portfolio Personal</title>
-  <meta name="description"
-    content="Portfolio personal de Rebeca Sánchez. Desarrollador Web en formación aprendiendo HTML y CSS.">
+  <title>Rebeca Sánchez - Portafolio Web</title>
+  <meta name="description" content="Portafolio de diseño y desarrollo web de Rebeca Sánchez.">
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-  <!-- Header con navegación -->
+
+  <!-- NAVEGACIÓN -->
   <header class="header">
     <div class="header__container">
-      <div class="header__brand">
-        <h1 class="header__name">Rebeca Sánchez</h1>
-        <p class="header__tagline">Desarrollador Web en Formación</p>
-      </div>
-
-      <nav class="nav">
+      <nav class="nav" aria-label="Navegación principal">
         <ul class="nav__list">
-          <li class="nav__item">
-            <a href="#inicio" class="nav__link nav__link--active">Inicio</a>
-          </li>
-          <li class="nav__item">
-            <a href="#sobre-mi" class="nav__link">Sobre mí</a>
-          </li>
-          <li class="nav__item">
-            <a href="#proyectos" class="nav__link">Proyectos</a>
-          </li>
-          <li class="nav__item">
-            <a href="#habilidades" class="nav__link">Habilidades</a>
-          </li>
-          <li class="nav__item">
-            <a href="#contacto" class="nav__link">Contacto</a>
-          </li>
+          <li><a href="#inicio" class="nav__link nav__link--active">Inicio</a></li>
+          <li><a href="#sobre-mi" class="nav__link">Sobre mí</a></li>
+          <li><a href="#proyectos" class="nav__link">Proyectos</a></li>
+          <li><a href="#habilidades" class="nav__link">Habilidades</a></li>
+          <li><a href="#contacto" class="nav__link">Contacto</a></li>
         </ul>
       </nav>
     </div>
   </header>
-   <!-- Contenido principal -->
+
   <main class="main">
-    <!-- Hero Section -->
-    <section class="hero" id="inicio">
-      <div class="hero__container">
-        <h2 class="hero__title">¡Hola! Soy Rebeca Sánchez</h2>
-        <p class="hero__subtitle">Desarrollador Web en Formación</p>
-        <p class="hero__description">
-          Estoy aprendiendo HTML y CSS para crear sitios web elegantes
-          y funcionales. Mi pasión: transformar ideas en experiencias
-          web increíbles.
-        </p>
 
-        <div class="hero__actions">
-          <a href="#proyectos" class="button button--primary">Ver Mis Proyectos</a>
-          <a href="#contacto" class="button button--secondary">Contáctame</a>
-        </div>
+    <div class="portfolio-layout">
 
-        <div class="hero__stats">
-          <div class="stat">
-            <span class="stat__number">12+</span>
-            <span class="stat__label">Meses aprendiendo</span>
+      <!-- COLUMNA IZQUIERDA -->
+      <div class="content-column">
+
+        <!-- PRESENTACIÓN -->
+        <section class="hero" id="inicio">
+
+          <div class="hero__content">
+
+            <span class="hero__eyebrow">
+              DISEÑO Y DESARROLLO WEB
+            </span>
+
+            <h1 class="hero__title">
+              ¡Hola! Soy Rebeca Sánchez
+            </h1>
+
+            <p class="hero__subtitle">
+              Diseño web con creatividad y propósito
+            </p>
+
+            <p class="hero__description">
+              Me gusta transformar ideas en experiencias web elegantes,
+              funcionales y fáciles de utilizar. Cada proyecto es una
+              oportunidad para combinar diseño, estructura y creatividad.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#proyectos" class="button button--primary">
+                Ver mis proyectos
+              </a>
+
+              <a href="#contacto" class="button button--secondary">
+                Contáctame
+              </a>
+            </div>
+
           </div>
-          <div class="stat">
-            <span class="stat__number">3+</span>
-            <span class="stat__label">Proyectos completados</span>
-          </div>
-          <div class="stat">
-            <span class="stat__number">5+</span>
-            <span class="stat__label">Tecnologías</span>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- Sobre Mí -->
-    <section class="about" id="sobre-mi">
-      <div class="about__container">
-        <h2 class="about__title">Mi Viaje en el Desarrollo Web</h2>
+          <!-- FOTOGRAFÍA -->
+          <figure class="hero__portrait">
+            <img
+              src="assets/rebeca.png"
+              alt="Retrato de Rebeca Sánchez"
+              class="hero__photo">
+          </figure>
 
-        <p class="about__intro">
-          Soy <strong>desarrollador web en formación</strong>,
-          actualmente aprendiendo HTML y CSS para crear sitios
-          web elegantes y funcionales.
-        </p>
+        </section>
 
-        <p class="about__text">
-          Me apasiona la tecnología y el diseño. Cada día descubro
-          nuevas formas de mejorar mis habilidades y crear
-          mejores experiencias web.
-        </p>
+        <!-- SOBRE MÍ -->
+        <section class="about" id="sobre-mi">
 
-        <blockquote class="quote">
-          <p class="quote__text">
-            "El buen diseño es obvio. El gran diseño es transparente.
-            Mi objetivo es crear sitios web que sean ambos: elegantes
-            y funcionales."
+          <h2 class="section-title">
+            Sobre mí
+          </h2>
+
+          <p class="about__intro">
+            Creo que un buen sitio web debe combinar una identidad visual
+            atractiva con una estructura clara y funcional.
           </p>
-          <cite class="quote__author">— Mi filosofía de aprendizaje</cite>
-        </blockquote>
 
-        <div class="values">
-          <h3 class="values__title">Mis Valores</h3>
-          <ul class="values__list">
-            <li class="values__item">
-              <span class="values__icon">🎯</span>
-              <strong>Dedicación</strong>
-              <span>Comprometida con mi aprendizaje diario</span>
-            </li>
-            <li class="values__item">
-              <span class="values__icon">📚</span>
-              <strong>Curiosidad</strong>
-              <span>Siempre explorando nuevas tecnologías</span>
-            </li>
-            <li class="values__item">
-              <span class="values__icon">🤝</span>
-              <strong>Comunidad</strong>
-              <span>Aprendiendo y compartiendo con otros</span>
-            </li>
-            <li class="values__item">
-              <span class="values__icon">💡</span>
-              <strong>Creatividad</strong>
-              <span>Buscando soluciones innovadoras</span>
-            </li>
-          </ul>
-        </div>
+          <p class="about__text">
+            Me gusta investigar, experimentar, analizar y encontrar
+            soluciones. Para mí, el diseño no se trata solamente de
+            utilizar herramientas, sino de comprender cómo funcionan
+            y aprovechar sus posibilidades para crear proyectos reales.
+          </p>
+
+          <blockquote class="quote">
+            <p class="quote__text">
+              "El buen diseño es obvio. El gran diseño es transparente.
+              Mi objetivo es crear sitios web que sean elegantes
+              y funcionales."
+            </p>
+
+            <cite class="quote__author">
+              — Mi filosofía de diseño
+            </cite>
+          </blockquote>
+
+          <div class="values">
+
+            <h3 class="subsection-title">
+              Mis valores
+            </h3>
+
+            <ul class="values__list">
+
+              <li class="values__item">
+                <span class="values__icon">🎯</span>
+                <strong>Dedicación</strong>
+                <span>Atención al detalle en cada proyecto.</span>
+              </li>
+
+              <li class="values__item">
+                <span class="values__icon">📚</span>
+                <strong>Curiosidad</strong>
+                <span>Explorar nuevas ideas y posibilidades.</span>
+              </li>
+
+              <li class="values__item">
+                <span class="values__icon">🤝</span>
+                <strong>Colaboración</strong>
+                <span>Compartir ideas y perspectivas.</span>
+              </li>
+
+              <li class="values__item">
+                <span class="values__icon">💡</span>
+                <strong>Creatividad</strong>
+                <span>Buscar soluciones diferentes.</span>
+              </li>
+
+            </ul>
+          </div>
+
+        </section>
+
+        <!-- PROYECTOS -->
+        <section class="projects" id="proyectos">
+
+          <h2 class="section-title">
+            Mis proyectos web
+          </h2>
+
+          <p class="projects__description">
+            Una selección de proyectos donde exploro diseño visual,
+            estructura, identidad y experiencia de navegación.
+          </p>
+
+          <p class="projects__empty">
+            Estoy preparando la presentación de mis proyectos.
+            Muy pronto podrás conocerlos aquí.
+          </p>
+
+        </section>
+
       </div>
-    </section>
 
-    <!-- Proyectos -->
-    <section class="projects" id="proyectos">
-      <div class="projects__container">
-        <h2 class="projects__title">Mis Proyectos de Práctica</h2>
-        <p class="projects__description">
-          Cada proyecto representa mi progreso aprendiendo desarrollo web.
-          Desde páginas simples hasta este portfolio completo.
-        </p>
+      <!-- COLUMNA DERECHA -->
+      <aside class="sidebar">
 
-        <div class="projects__grid">
-          <article class="project">
-            <h3 class="project__title">Mi Primer Sitio Web</h3>
-            <p class="project__description">
-              Mi primer proyecto completo usando HTML y CSS. Una página
-              simple pero bien estructurada donde apliqué los conceptos
-              básicos aprendidos.
-            </p>
+        <!-- HABILIDADES -->
+        <section class="sidebar__section" id="habilidades">
 
-            <h4 class="project__subtitle">Lo que aprendí:</h4>
-            <ul class="project__learnings">
-              <li>Estructura semántica de HTML</li>
-              <li>Box Model y layout básico</li>
-              <li>Estilos CSS fundamentales</li>
-              <li>Principios básicos de accesibilidad</li>
-              <li>Introducción al diseño responsivo</li>
-            </ul>
+          <span class="sidebar__eyebrow">
+            CONOCIMIENTOS
+          </span>
 
-            <div class="project__technologies">
-              <span class="tag">HTML5</span>
-              <span class="tag">CSS3</span>
-            </div>
+          <h2 class="sidebar__title">
+            Mis habilidades
+          </h2>
 
-            <div class="project__links">
-              <a href="#" class="project__link">Ver proyecto</a>
-              <a href="#" class="project__link">Ver código</a>
-            </div>
-          </article>
-
-          <article class="project project--featured">
-            <span class="project__badge">Destacado</span>
-            <h3 class="project__title">Portfolio Personal</h3>
-            <p class="project__description">
-              Este mismo portfolio que estás viendo. Mi proyecto más
-              completo donde aplico todo lo aprendido en HTML y CSS.
-            </p>
-
-            <h4 class="project__subtitle">Características:</h4>
-            <ul class="project__learnings">
-              <li>HTML semántico y accesible</li>
-              <li>CSS moderno y organizado</li>
-              <li>Diseño responsivo</li>
-              <li>Metodología BEM</li>
-              <li>Optimización de rendimiento</li>
-            </ul>
-
-            <div class="project__technologies">
-              <span class="tag">HTML5</span>
-              <span class="tag">CSS3</span>
-              <span class="tag">BEM</span>
-            </div>
-
-            <div class="project__links">
-              <a href="#" class="project__link">Ver proyecto</a>
-              <a href="#" class="project__link">Ver código</a>
-            </div>
-          </article>
-
-          <article class="project">
-            <h3 class="project__title">Ookini</h3>
-            <p class="project__description">
-              Sitio web para una cafetería de café de especialidad, desarrollado como proyecto práctico. 
-              Su propuesta digital busca transmitir la identidad del establecimiento y 
-              presentar su concepto alrededor de la cultura del café.
-            </p>
-
-            <h4 class="project__subtitle">Enfoque del proyecto:</h4>
-            <ul class="project__learnings">
-              <li>Identidad visual de la cafetería</li>
-              <li>Presentación del concepto de café de especialidad</li>
-              <li>Organización y estructura del contenido</li>
-              <li>Diseño visual y armonía de colores</li>
-              <li>Experiencia de navegación del usuario</li>
-            </ul>
-
-            <div class="project__technologies">
-              <span class="tag">HTML5</span>
-              <span class="tag">CSS3</span>
-              <span class="tag">Diseño web</span>
-            </div>
-
-            <div class="project__links">
-              <a href="#" class="project__link">Ver proyecto</a>
-              <a href="#" class="project__link">Ver código</a>
-            </div>
-          </article>
-         </div>
-    </section>
-
-    <!-- Habilidades -->
-    <section class="skills" id="habilidades">
-      <div class="skills__container">
-        <h2 class="skills__title">Mis Habilidades</h2>
-
-        <h3 class="skills__subtitle">Tecnologías que estoy aprendiendo</h3>
-
-        <div class="skills__list">
+          <!-- HTML5 -->
           <div class="skill">
-            <h4 class="skill__name">HTML5 & Semántica</h4>
-            <div class="skill__bar">
+
+            <div class="skill__header">
+              <h3 class="skill__name">HTML5</h3>
+              <span class="skill__status">Completado</span>
+            </div>
+
+            <div
+              class="skill__bar"
+              role="progressbar"
+              aria-label="Curso de HTML5 completado"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="100">
+
               <div class="skill__progress skill__progress--html"></div>
+
             </div>
-            <span class="skill__percentage">75%</span>
+
+            <span class="skill__percentage">
+              100% · Curso finalizado
+            </span>
+
           </div>
 
+          <!-- CSS3 -->
           <div class="skill">
-            <h4 class="skill__name">CSS3 & Diseño</h4>
-            <div class="skill__bar">
+
+            <div class="skill__header">
+              <h3 class="skill__name">CSS3</h3>
+              <span class="skill__status">Completado</span>
+            </div>
+
+            <div
+              class="skill__bar"
+              role="progressbar"
+              aria-label="Curso de CSS3 completado"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="100">
+
               <div class="skill__progress skill__progress--css"></div>
+
             </div>
-            <span class="skill__percentage">60%</span>
+
+            <span class="skill__percentage">
+              100% · Curso finalizado
+            </span>
+
           </div>
 
+          <!-- JAVASCRIPT -->
           <div class="skill">
-            <h4 class="skill__name">JavaScript (Comenzando)</h4>
-            <div class="skill__bar">
-              <div class="skill__progress skill__progress--js"></div>
-            </div>
-            <span class="skill__percentage">20%</span>
-          </div>
-        </div>
 
-        <div class="learning">
-          <h3 class="learning__title">Actualmente aprendiendo:</h3>
+            <div class="skill__header">
+              <h3 class="skill__name">JavaScript</h3>
+              <span class="skill__status">Próximo</span>
+            </div>
+
+            <div
+              class="skill__bar"
+              role="progressbar"
+              aria-label="Curso de JavaScript pendiente"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="0">
+
+              <div class="skill__progress skill__progress--js"></div>
+
+            </div>
+
+            <span class="skill__percentage">
+              Por comenzar
+            </span>
+
+          </div>
+
+        </section>
+
+        <!-- APRENDIZAJE -->
+        <section class="sidebar__section">
+
+          <span class="sidebar__eyebrow">
+            EN CONSTANTE EXPLORACIÓN
+          </span>
+
+          <h2 class="sidebar__title">
+            Aprendizaje
+          </h2>
+
           <ul class="learning__list">
             <li class="learning__item">Flexbox y Grid Layout</li>
             <li class="learning__item">Animaciones CSS</li>
-            <li class="learning__item">Diseño Responsive</li>
-            <li class="learning__item">Accesibilidad Web</li>
-            <li class="learning__item">Mejores prácticas</li>
+            <li class="learning__item">Diseño responsive</li>
+            <li class="learning__item">Accesibilidad web</li>
+            <li class="learning__item">Buenas prácticas</li>
           </ul>
-        </div>
-      </div>
-    </section>
 
-    <!-- Contacto -->
-    <section class="contact" id="contacto">
-      <div class="contact__container">
-        <h2 class="contact__title">¿Te gustaría conectar?</h2>
-        <p class="contact__description">
-          Siempre estoy buscando aprender de otros desarrolladores,
-          compartir experiencias y tal vez colaborar en proyectos
-          interesantes.
-        </p>
+        </section>
 
-        <div class="contact__methods">
+        <!-- CONTACTO -->
+        <section class="sidebar__section contact" id="contacto">
+
+          <span class="sidebar__eyebrow">
+            HABLEMOS
+          </span>
+
+          <h2 class="sidebar__title">
+            Contacto
+          </h2>
+
           <div class="contact__method">
             <h3 class="contact__method-title">📧 Email</h3>
+
             <a href="mailto:nohemusanchez@gmail.com" class="contact__link">
               nohemusanchez@gmail.com
             </a>
@@ -293,6 +303,7 @@
 
           <div class="contact__method">
             <h3 class="contact__method-title">💻 GitHub</h3>
+
             <a href="https://github.com/beckysanz" class="contact__link">
               @beckysanz
             </a>
@@ -300,23 +311,25 @@
 
           <div class="contact__method">
             <h3 class="contact__method-title">💼 LinkedIn</h3>
+
             <a href="https://linkedin.com/in/nohemusanchez" class="contact__link">
               /in/nohemusanchez
             </a>
           </div>
-        </div>
 
-        <a href="#" class="button button--primary button--large">
-          📄 Descargar CV (PDF)
-        </a>
-      </div>
-    </section>
+        </section>
+
+      </aside>
+
+    </div>
+
   </main>
 
-  <!-- Footer -->
+  <!-- FOOTER -->
   <footer class="footer">
     <div class="footer__container">
-      <nav class="footer__nav">
+
+      <nav class="footer__nav" aria-label="Navegación del pie de página">
         <a href="#inicio" class="footer__link">Inicio</a>
         <a href="#sobre-mi" class="footer__link">Sobre mí</a>
         <a href="#proyectos" class="footer__link">Proyectos</a>
@@ -325,13 +338,15 @@
       </nav>
 
       <p class="footer__copyright">
-        © 2025 Nohemy Sánchez - Portfolio Personal
+        © 2026 Rebeca Sánchez - Portafolio Web
       </p>
 
       <p class="footer__credits">
-        Diseñado y desarrollado con ❤️ mientras aprendo HTML y CSS
+        Diseño web con creatividad y propósito.
       </p>
+
     </div>
   </footer>
-</body>
 
+</body>
+</html>

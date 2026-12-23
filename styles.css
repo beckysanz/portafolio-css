@@ -1,92 +1,78 @@
-/* ===========================================
-   1. RESET BÁSICO
-   =========================================== */
+
+/* =========================================
+   1. PALETA TERRACOTA
+   ========================================= */
+
+:root {
+  --color-primary: #B66A4E;
+  --color-secondary: #D9A08B;
+  --color-terracotta-dark: #8C4938;
+  --color-light: #FBF7F3;
+  --color-dark: #49352F;
+  --color-text: #75635E;
+  --color-border: #EAD9D0;
+  --color-white: #FFFDFC;
+
+  --shadow-soft: 0 4px 14px rgba(73, 53, 47, 0.06);
+  --shadow-hover: 0 8px 20px rgba(73, 53, 47, 0.11);
+}
+
+
+/* =========================================
+   2. RESET Y ESTILOS GENERALES
+   ========================================= */
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 16px;
-  line-height: 1.6;
-  color: #333333;
-  background-color: #ffffff;
+html {
+  scroll-behavior: smooth;
 }
 
-/* ===========================================
-     2. TIPOGRAFÍA GENERAL
-     =========================================== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-light);
+}
+
 h1,
 h2,
 h3,
 h4 {
-  font-weight: bold;
+  color: var(--color-dark);
   line-height: 1.2;
-  margin-bottom: 16px;
-  color: #1a1a1a;
-}
-
-h1 {
-  font-size: 32px;
-}
-
-h2 {
-  font-size: 28px;
-  margin-top: 48px;
-}
-
-h3 {
-  font-size: 24px;
-  margin-top: 32px;
-}
-
-h4 {
-  font-size: 18px;
-  margin-top: 24px;
 }
 
 p {
-  margin-bottom: 16px;
+  margin-bottom: 14px;
 }
 
-strong {
-  font-weight: bold;
-  color: #000000;
-}
-
-/* ===========================================
-     3. ENLACES
-     =========================================== */
-a {
-  color: #2563eb;
-  text-decoration: none;
-}
-
-a:hover {
-  color: #1d4ed8;
-  text-decoration: underline;
-}
-
-a:active {
-  color: #1e40af;
-}
-
-/* ===========================================
-     4. LISTAS
-     =========================================== */
 ul {
   list-style: none;
 }
 
-/* ===========================================
-     5. HEADER
-     =========================================== */
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+strong {
+  color: var(--color-primary);
+}
+
+
+/* =========================================
+   3. HEADER Y NAVEGACIÓN
+   ========================================= */
+
 .header {
-  background-color: #f8f9fa;
-  border-bottom: 1px solid #e0e0e0;
-  padding: 24px 0;
+  padding: 10px 0;
+  background-color: var(--color-light);
 }
 
 .header__container {
@@ -95,592 +81,1336 @@ ul {
   padding: 0 20px;
 }
 
-.header__brand {
-  text-align: center;
-  margin-bottom: 24px;
-}
-
-.header__name {
-  color: #1a1a1a;
-  margin-bottom: 8px;
-}
-
-.header__tagline {
-  color: #666666;
-  font-size: 14px;
-}
-
-/* ===========================================
-     6. NAVEGACIÓN
-     =========================================== */
 .nav {
   text-align: center;
 }
 
 .nav__list {
-  display: inline-block;
-}
-
-.nav__item {
-  display: inline-block;
-  margin: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .nav__link {
-  padding: 8px 12px;
-  display: inline-block;
-  color: #333333;
+  display: block;
+  padding: 6px 18px;
+  border-radius: 7px;
+  color: var(--color-dark);
   font-weight: 500;
+  transition: all 0.3s ease;
 }
 
 .nav__link:hover {
-  color: #2563eb;
-  text-decoration: none;
+  background-color: #F3E2D9;
+  color: var(--color-terracotta-dark);
 }
 
 .nav__link--active {
-  color: #2563eb;
-  font-weight: bold;
+  background: linear-gradient(
+    135deg,
+    var(--color-terracotta-dark),
+    var(--color-primary)
+  );
+
+  color: #FFFFFF;
+  box-shadow: 0 3px 8px rgba(140, 73, 56, 0.15);
 }
 
-/* ===========================================
-     7. MAIN CONTENT
-     =========================================== */
+.nav__link--active:hover {
+  color: #FFFFFF;
+  background: var(--color-terracotta-dark);
+}
+
+
+/* =========================================
+   4. CONTENIDO PRINCIPAL
+   ========================================= */
+
 .main {
+  max-width: 1240px;
   margin: 0 auto;
-  max-width: 1200px;
-  padding: 0 20px;
+  padding: 20px;
 }
 
-/* ===========================================
-     8. HERO SECTION
-     =========================================== */
+
+/* =========================================
+   5. GRID GENERAL DEL PORTAFOLIO
+   ========================================= */
+
+.portfolio-layout {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.8fr)
+    minmax(260px, 0.9fr);
+
+  align-items: start;
+  gap: 28px;
+  padding: 32px;
+
+  background: linear-gradient(
+    135deg,
+    #FBF7F3 0%,
+    #F9F1EC 55%,
+    #F5EAE4 100%
+  );
+
+  border: 1px solid rgba(234, 217, 208, 0.8);
+  border-radius: 16px;
+}
+
+/* COLUMNA IZQUIERDA */
+
+.content-column {
+  display: flex;
+  flex-direction: column;
+  gap: 38px;
+  min-width: 0;
+}
+
+
+/* =========================================
+   6. PRESENTACIÓN
+   ========================================= */
+
 .hero {
-  padding: 64px 0;
-  text-align: center;
-  background-color: #f0f4f8;
-  margin-bottom: 48px;
+  padding: 26px 12px 32px;
+  text-align: left;
 }
 
-.hero__container {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 0 20px;
+.hero__eyebrow {
+  display: inline-block;
+  color: var(--color-terracotta-dark);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.8px;
+  margin-bottom: 14px;
 }
 
 .hero__title {
-  font-size: 48px;
-  color: #1a1a1a;
+  font-size: clamp(32px, 4vw, 46px);
   margin-bottom: 16px;
 }
 
 .hero__subtitle {
-  font-size: 24px;
-  color: #2563eb;
-  margin-bottom: 24px;
+  color: var(--color-primary);
+  font-size: 20px;
   font-weight: 600;
+  margin-bottom: 18px;
 }
 
 .hero__description {
-  font-size: 18px;
-  color: #666666;
-  margin-bottom: 32px;
-  max-width: 600px;
-  margin-left: auto;
-  margin-right: auto;
+  max-width: 660px;
+  font-size: 16px;
+  color: var(--color-text);
+  margin-bottom: 26px;
 }
+
+
+/* =========================================
+   7. BOTONES CON FLEXBOX
+   ========================================= */
 
 .hero__actions {
-  margin-bottom: 48px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
-.hero__stats {
-  text-align: center;
-}
-
-.stat {
-  display: inline-block;
-  margin: 0 32px;
-  text-align: center;
-}
-
-.stat__number {
-  display: block;
-  font-size: 32px;
-  font-weight: bold;
-  color: #2563eb;
-  margin-bottom: 8px;
-}
-
-.stat__label {
-  font-size: 14px;
-  color: #666666;
-}
-
-/* ===========================================
-     9. BOTONES
-     =========================================== */
 .button {
-  display: inline-block;
-  padding: 12px 24px;
-  margin: 8px;
-  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 9px 19px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+
+  font-size: 14px;
   font-weight: 600;
   text-align: center;
-  border: 2px solid transparent;
+
   cursor: pointer;
-  text-decoration: none;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
 
 .button--primary {
-  background-color: #2563eb;
-  color: #ffffff;
-  border-color: #2563eb;
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #FFFFFF;
+  box-shadow: 0 3px 9px rgba(140, 73, 56, 0.13);
 }
 
 .button--primary:hover {
-  background-color: #1d4ed8;
-  border-color: #1d4ed8;
-  text-decoration: none;
+  background-color: var(--color-terracotta-dark);
+  border-color: var(--color-terracotta-dark);
+  color: #FFFFFF;
+
+  transform: translateY(-3px);
+  box-shadow: 0 7px 15px rgba(140, 73, 56, 0.2);
 }
 
 .button--secondary {
-  background-color: #ffffff;
-  color: #2563eb;
-  border-color: #2563eb;
+  background-color: transparent;
+  border-color: var(--color-primary);
+  color: var(--color-terracotta-dark);
 }
 
 .button--secondary:hover {
-  background-color: #f0f4ff;
-  text-decoration: none;
+  background-color: #F3E2D9;
+  color: var(--color-terracotta-dark);
+
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-soft);
 }
 
-.button--large {
-  padding: 16px 32px;
-  font-size: 18px;
+.button:active {
+  transform: scale(0.97);
 }
 
-/* ===========================================
-     10. ABOUT SECTION
-     =========================================== */
+
+/* =========================================
+   8. SOBRE MÍ
+   ========================================= */
+
 .about {
-  padding: 48px 0;
+  padding: 10px 12px;
 }
 
-.about__container {
-  max-width: 800px;
-  margin: 0 auto;
-}
-
-.about__title {
-  text-align: center;
-  color: #1a1a1a;
-  margin-bottom: 32px;
+.section-title {
+  font-size: 27px;
+  margin-bottom: 22px;
 }
 
 .about__intro {
-  font-size: 20px;
-  text-align: center;
-  color: #333333;
-  margin-bottom: 24px;
+  font-size: 18px;
+  color: var(--color-dark);
+  margin-bottom: 18px;
 }
 
 .about__text {
-  color: #666666;
-  margin-bottom: 32px;
+  font-size: 15px;
+  color: var(--color-text);
+  margin-bottom: 22px;
 }
 
-/* ===========================================
-     11. QUOTE
-     =========================================== */
+
+/* =========================================
+   9. FILOSOFÍA
+   ========================================= */
+
 .quote {
-  background-color: #f8f9fa;
-  padding: 24px;
-  margin: 32px 0;
-  border-left: 4px solid #2563eb;
+  position: relative;
+  padding: 20px;
+  margin: 22px 0;
+
+  background-color: rgba(255, 253, 252, 0.75);
+  border-left: 3px solid var(--color-primary);
+  border-radius: 8px;
+
+  box-shadow: var(--shadow-soft);
 }
 
 .quote__text {
-  font-size: 18px;
+  color: var(--color-dark);
+  font-size: 16px;
   font-style: italic;
-  color: #333333;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 
 .quote__author {
-  color: #666666;
-  font-size: 14px;
   display: block;
   text-align: right;
+  font-size: 13px;
+  color: var(--color-text);
 }
 
-/* ===========================================
-     12. VALUES
-     =========================================== */
-.values {
-  margin-top: 48px;
+.subsection-title {
+  font-size: 21px;
+  margin: 28px 0 18px;
 }
 
-.values__title {
-  text-align: center;
-  margin-bottom: 32px;
-}
+
+/* =========================================
+   10. VALORES CON GRID
+   ========================================= */
 
 .values__list {
-  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
 }
 
 .values__item {
-  padding: 16px;
-  margin-bottom: 16px;
-  background-color: #f8f9fa;
-  border: 1px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+
+  padding: 15px;
+
+  background-color: rgba(255, 253, 252, 0.8);
+  border: 1px solid var(--color-border);
+  border-radius: 9px;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .values__item:hover {
-  background-color: #f0f4f8;
-  border-color: #2563eb;
+  border-color: var(--color-secondary);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
 }
 
 .values__icon {
-  font-size: 24px;
-  margin-right: 12px;
+  display: inline-block;
+  font-size: 21px;
+  transition: transform 0.3s ease;
+}
+
+.values__item:hover .values__icon {
+  transform: rotate(-8deg) scale(1.12);
 }
 
 .values__item strong {
-  margin-right: 8px;
+  font-size: 14px;
+  color: var(--color-terracotta-dark);
 }
 
-.values__item span {
-  color: #666666;
+.values__item span:last-child {
+  width: 100%;
+  font-size: 13px;
+  color: var(--color-text);
 }
 
-/* ===========================================
-     13. PROJECTS SECTION
-     =========================================== */
+
+/* =========================================
+   11. PROYECTOS CON GRID
+   ========================================= */
+
 .projects {
-  padding: 64px 0;
-  background-color: #f8f9fa;
-}
-
-.projects__container {
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
-.projects__title {
-  text-align: center;
-  margin-bottom: 16px;
+  padding: 10px 12px;
 }
 
 .projects__description {
-  text-align: center;
-  color: #666666;
-  margin-bottom: 48px;
-  max-width: 600px;
-  margin-left: auto;
-  margin-right: auto;
+  max-width: 650px;
+  color: var(--color-text);
+  margin-bottom: 25px;
 }
 
 .projects__grid {
-  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 16px;
 }
 
-/* ===========================================
-     14. PROJECT CARD
-     =========================================== */
+
+/* =========================================
+   12. TARJETAS DE PROYECTOS
+   ========================================= */
+
 .project {
-  background-color: #ffffff;
-  padding: 32px;
-  margin-bottom: 32px;
-  border: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  min-width: 0;
+  padding: 20px;
+
+  background-color: rgba(255, 253, 252, 0.85);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+
+  box-shadow: var(--shadow-soft);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .project:hover {
-  border-color: #2563eb;
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--color-secondary);
 }
 
 .project--featured {
-  border: 2px solid #2563eb;
-  position: relative;
+  border: 2px solid var(--color-primary);
 }
 
-.project__badge {
-  background-color: #2563eb;
-  color: #ffffff;
-  padding: 4px 12px;
-  font-size: 12px;
+.project__category {
+  color: var(--color-terracotta-dark);
   font-weight: bold;
-  text-transform: uppercase;
-  display: inline-block;
-  margin-bottom: 16px;
+  font-size: 10px;
+  letter-spacing: 1px;
+
+  padding: 5px 9px;
+  margin-bottom: 13px;
+
+  background-color: #F3E2D9;
+  border-radius: 5px;
 }
 
 .project__title {
-  color: #1a1a1a;
-  margin-bottom: 16px;
+  font-size: 19px;
+  margin-bottom: 12px;
 }
 
 .project__description {
-  color: #666666;
-  margin-bottom: 24px;
+  font-size: 13px;
+  margin-bottom: 16px;
+  color: var(--color-text);
 }
 
 .project__subtitle {
-  font-size: 16px;
-  color: #333333;
-  margin-top: 24px;
-  margin-bottom: 12px;
+  font-size: 15px;
+  color: var(--color-terracotta-dark);
+  margin: 8px 0 10px;
 }
 
 .project__learnings {
   list-style: disc;
-  padding-left: 24px;
-  margin-bottom: 24px;
+  padding-left: 19px;
+  margin-bottom: 16px;
 }
 
 .project__learnings li {
-  color: #666666;
-  margin-bottom: 8px;
+  font-size: 13px;
+  color: var(--color-text);
+  margin-bottom: 6px;
 }
 
 .project__technologies {
-  margin-bottom: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+
+  margin-top: auto;
+  margin-bottom: 16px;
 }
 
 .tag {
   display: inline-block;
-  background-color: #e0f2fe;
-  color: #0369a1;
-  padding: 4px 12px;
-  margin-right: 8px;
-  font-size: 14px;
+  padding: 4px 9px;
+
+  color: var(--color-terracotta-dark);
+  background-color: #F3E2D9;
+
+  border-radius: 5px;
+  font-size: 11px;
   font-weight: 600;
+
+  transition: transform 0.25s ease;
+}
+
+.tag:hover {
+  transform: translateY(-2px);
 }
 
 .project__links {
-  text-align: left;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
 }
 
 .project__link {
-  display: inline-block;
-  margin-right: 16px;
+  font-size: 12px;
   font-weight: 600;
+  transition: color 0.3s ease;
 }
 
-/* ===========================================
-     15. SKILLS SECTION
-     =========================================== */
-.skills {
-  padding: 64px 0;
+.project__link:hover {
+  text-decoration: underline;
 }
 
-.skills__container {
-  max-width: 800px;
-  margin: 0 auto;
+
+/* =========================================
+   13. COLUMNA SECUNDARIA
+   ========================================= */
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+
+  min-width: 0;
+  padding: 24px;
+
+  background-color: rgba(255, 253, 252, 0.82);
+  border: 1px solid rgba(234, 217, 208, 0.9);
+  border-radius: 12px;
+
+  box-shadow: var(--shadow-soft);
 }
 
-.skills__title {
-  text-align: center;
-  margin-bottom: 16px;
+.sidebar__section {
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--color-border);
 }
 
-.skills__subtitle {
-  text-align: center;
-  color: #666666;
-  margin-bottom: 32px;
+.sidebar__section:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
 }
 
-.skills__list {
-  margin-bottom: 48px;
+.sidebar__eyebrow {
+  display: block;
+  color: var(--color-terracotta-dark);
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
 }
+
+.sidebar__title {
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+
+/* =========================================
+   14. HABILIDADES Y BARRAS DE PROGRESO
+   ========================================= */
 
 .skill {
-  margin-bottom: 32px;
+  margin-bottom: 24px;
+}
+
+.skill__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
 }
 
 .skill__name {
-  margin-bottom: 8px;
-  color: #1a1a1a;
+  font-size: 15px;
+  color: var(--color-dark);
+  margin: 0;
 }
 
-.skill__bar {
-  background-color: #e0e0e0;
-  height: 24px;
-  position: relative;
-  margin-bottom: 8px;
-}
-
-.skill__progress {
-  background-color: #2563eb;
-  height: 100%;
-  position: absolute;
-  top: 0;
-  left: 0;
-}
-
-.skill__progress--html {
-  width: 75%;
-}
-
-.skill__progress--css {
-  width: 60%;
-}
-
-.skill__progress--js {
-  width: 20%;
-}
-
-.skill__percentage {
-  color: #666666;
-  font-size: 14px;
-}
-
-/* ===========================================
-     16. LEARNING
-     =========================================== */
-.learning {
-  background-color: #f8f9fa;
-  padding: 24px;
-}
-
-.learning__title {
-  margin-bottom: 16px;
-  color: #1a1a1a;
-}
-
-.learning__list {
-  list-style: disc;
-  padding-left: 24px;
-}
-
-.learning__item {
-  color: #666666;
-  margin-bottom: 8px;
-}
-
-/* ===========================================
-     17. CONTACT SECTION
-     =========================================== */
-.contact {
-  padding: 64px 0;
-  background-color: #f0f4f8;
-}
-
-.contact__container {
-  max-width: 800px;
-  margin: 0 auto;
-  text-align: center;
-}
-
-.contact__title {
-  margin-bottom: 16px;
-}
-
-.contact__description {
-  color: #666666;
-  margin-bottom: 48px;
-  max-width: 600px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.contact__methods {
-  margin-bottom: 48px;
-}
-
-.contact__method {
-  display: inline-block;
-  margin: 0 32px 32px;
-  text-align: center;
-}
-
-.contact__method-title {
-  font-size: 18px;
-  margin-bottom: 8px;
-  color: #1a1a1a;
-}
-
-.contact__link {
-  color: #2563eb;
+.skill__status {
+  color: var(--color-terracotta-dark);
+  font-size: 11px;
   font-weight: 600;
 }
 
-/* ===========================================
-     18. FOOTER
-     =========================================== */
+/* Fondo de la barra */
+
+.skill__bar {
+  width: 100%;
+  height: 10px;
+
+  background-color: #EAD9D0;
+  border-radius: 20px;
+  overflow: hidden;
+
+  margin-bottom: 7px;
+}
+
+/* Parte animada de la barra */
+
+.skill__progress {
+  position: relative;
+  height: 100%;
+  width: 0;
+
+  background: linear-gradient(
+    90deg,
+    var(--color-terracotta-dark),
+    var(--color-primary),
+    var(--color-secondary)
+  );
+
+  border-radius: 20px;
+  overflow: hidden;
+
+  animation: llenarBarra 1.5s ease-out forwards;
+  animation-delay: var(--delay, 0s);
+}
+
+/* Porcentajes de cada curso */
+
+.skill__progress--html {
+  --progress: 100%;
+  --delay: 0.2s;
+}
+
+.skill__progress--css {
+  --progress: 100%;
+  --delay: 0.5s;
+}
+
+.skill__progress--js {
+  --progress: 0%;
+  --delay: 0.8s;
+}
+
+/* Texto debajo de las barras */
+
+.skill__percentage {
+  display: block;
+  font-size: 11px;
+  color: var(--color-text);
+}
+
+
+/* =========================================
+   15. APRENDIZAJE
+   ========================================= */
+
+.learning__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.learning__item {
+  padding: 9px 11px;
+
+  background-color: #F8EEE8;
+  border-radius: 6px;
+
+  color: var(--color-dark);
+  font-size: 13px;
+
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.learning__item:hover {
+  background-color: #F3E2D9;
+  transform: translateX(4px);
+}
+
+
+/* =========================================
+   16. CONTACTO
+   ========================================= */
+
+.contact__method {
+  margin-bottom: 18px;
+  transition: transform 0.3s ease;
+}
+
+.contact__method:hover {
+  transform: translateX(3px);
+}
+
+.contact__method-title {
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: var(--color-dark);
+}
+
+.contact__link {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-terracotta-dark);
+  overflow-wrap: anywhere;
+}
+
+.contact__link:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+
+/* =========================================
+   17. FOOTER
+   ========================================= */
+
 .footer {
-  background-color: #1a1a1a;
-  color: #ffffff;
-  padding: 48px 0;
+  max-width: 1240px;
+  margin: 28px auto 0;
+  padding: 35px 20px;
+
+  background-color: var(--color-dark);
+  color: #FFFFFF;
+
+  border-radius: 12px 12px 0 0;
   text-align: center;
 }
 
 .footer__container {
-  max-width: 1200px;
+  max-width: 1100px;
   margin: 0 auto;
-  padding: 0 20px;
 }
 
 .footer__nav {
-  margin-bottom: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+
+  margin-bottom: 22px;
 }
 
 .footer__link {
-  color: #ffffff;
-  margin: 0 16px;
-  display: inline-block;
+  color: #FFFFFF;
+  font-size: 13px;
+  transition: all 0.3s ease;
 }
 
 .footer__link:hover {
-  color: #93c5fd;
-  text-decoration: none;
+  color: var(--color-secondary);
+  transform: translateY(-2px);
 }
 
 .footer__copyright {
-  color: #9ca3af;
-  margin-bottom: 8px;
+  color: #E6D5CD;
+  font-size: 13px;
+  margin-bottom: 7px;
 }
 
 .footer__credits {
-  color: #9ca3af;
-  font-size: 14px;
+  color: #D9C8C0;
+  font-size: 12px;
+  margin-bottom: 0;
 }
 
-/*/* =========================================
-   PALETA ROSE GOLD
+
+/* =========================================
+   18. ANIMACIONES CON KEYFRAMES
    ========================================= */
 
-body {
-  background-color: #FBF6F2;
-  color: #604743;
+/* Aparición suave desde abajo */
+
+@keyframes aparecerSuave {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-h1, h2, h3, h4 {
-  color: #493632;
+/* Llenado de las barras */
+
+@keyframes llenarBarra {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: var(--progress);
+  }
+}
+
+/* Brillo que recorre las barras */
+
+@keyframes brilloBarra {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(100%);
+  }
+}
+
+/* Entrada del encabezado */
+
+@keyframes entrarDesdeArriba {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* =========================================
+   19. ANIMACIONES DE ENTRADA
+   ========================================= */
+
+.header {
+  animation: entrarDesdeArriba 0.6s ease-out both;
+}
+
+.content-column {
+  animation: aparecerSuave 0.7s ease-out both;
+}
+
+.sidebar {
+  animation: aparecerSuave 0.7s ease-out 0.2s both;
+}
+
+
+/* =========================================
+   20. BRILLO DE LAS BARRAS
+   ========================================= */
+
+.skill__progress::after {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 45%;
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.38),
+    transparent
+  );
+
+  animation: brilloBarra 1.2s ease-in-out 1.8s both;
+}
+
+
+/* =========================================
+   21. ESTADOS DE ACCESIBILIDAD
+   ========================================= */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--color-secondary);
+  outline-offset: 3px;
+}
+
+
+/* =========================================
+   22. RESPONSIVE - TABLETS
+   ========================================= */
+
+@media (max-width: 900px) {
+
+  .portfolio-layout {
+    grid-template-columns:
+      minmax(0, 1.4fr)
+      minmax(230px, 0.9fr);
+
+    gap: 18px;
+    padding: 22px;
+  }
+
+  .sidebar {
+    padding: 18px;
+  }
+
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* =========================================
+   23. RESPONSIVE - CELULARES
+   ========================================= */
+
+@media (max-width: 650px) {
+
+  .main {
+    padding: 10px;
+  }
+
+  .header__container {
+    padding: 0 10px;
+  }
+
+  .nav__list {
+    gap: 4px;
+  }
+
+  .nav__link {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+
+  .portfolio-layout {
+    grid-template-columns: 1fr;
+    padding: 18px;
+    gap: 25px;
+  }
+
+  .content-column {
+    gap: 24px;
+  }
+
+  .hero {
+    padding: 18px 6px 24px;
+    text-align: center;
+  }
+
+  .hero__title {
+    font-size: 34px;
+  }
+
+  .hero__subtitle {
+    font-size: 18px;
+  }
+
+  .hero__actions {
+    justify-content: center;
+  }
+
+  .about,
+  .projects {
+    padding: 8px 4px;
+  }
+
+  .values__list {
+    grid-template-columns: 1fr;
+  }
+
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .footer {
+    margin-top: 18px;
+  }
+
+}
+
+
+/* =========================================
+   24. PANTALLAS MUY PEQUEÑAS
+   ========================================= */
+
+@media (max-width: 400px) {
+
+  .portfolio-layout {
+    padding: 13px;
+  }
+
+  .nav__link {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+
+  .hero__title {
+    font-size: 30px;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__actions .button {
+    width: 100%;
+  }
+
+  .skill__status {
+    font-size: 10px;
+  }
+
+}
+
+
+/* =========================================
+   25. RESPETAR MOVIMIENTO REDUCIDO
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .skill__progress {
+    width: var(--progress);
+  }
+
+  .button:hover,
+  .project:hover,
+  .values__item:hover,
+  .learning__item:hover,
+  .contact__method:hover {
+    transform: none;
+  }
+
+}
+
+/* =========================================
+   MOVIMIENTO EXTRA - PORTAFOLIO
+   ========================================= */
+
+/* 1. ELEMENTO DECORATIVO FLOTANTE */
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: -55px;
+  right: -45px;
+
+  width: 170px;
+  height: 170px;
+
+  border: 1px solid rgba(182, 106, 78, 0.25);
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 0 16px rgba(182, 106, 78, 0.05),
+    0 0 0 32px rgba(182, 106, 78, 0.035);
+
+  pointer-events: none;
+  z-index: -1;
+
+  animation: flotarDecoracion 7s ease-in-out infinite;
+}
+
+@keyframes flotarDecoracion {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(14px) rotate(8deg);
+  }
+}
+
+
+/* 2. PUNTO ANIMADO EN LA PRESENTACIÓN */
+
+.hero__eyebrow::before {
+  content: "";
+  display: inline-block;
+
+  width: 7px;
+  height: 7px;
+
+  margin-right: 9px;
+  border-radius: 50%;
+
+  background-color: var(--color-primary);
+  vertical-align: middle;
+
+  animation: pulsoTerracota 2s ease-in-out infinite;
+}
+
+@keyframes pulsoTerracota {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(1.5);
+    opacity: 0.5;
+  }
+}
+
+
+/* 3. BRILLO EN LOS BOTONES */
+
+.button {
+  position: relative;
+  overflow: hidden;
+}
+
+.button::after {
+  content: "";
+  position: absolute;
+
+  top: -50%;
+  left: -100%;
+
+  width: 45%;
+  height: 200%;
+
+  background: rgba(255, 255, 255, 0.3);
+
+  transform: skewX(-25deg);
+  transition: left 0.6s ease;
+
+  pointer-events: none;
+}
+
+.button:hover::after {
+  left: 140%;
+}
+
+
+/* 4. ENTRADA ESCALONADA DE PROYECTOS */
+
+@keyframes aparecerTarjeta {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.project {
+  animation: aparecerTarjeta 0.8s ease both;
+}
+
+.project:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.project:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.project:nth-child(3) {
+  animation-delay: 0.5s;
+}
+
+
+/* 5. ENTRADA DE LAS SECCIONES LATERALES */
+
+@keyframes entrarLateral {
+  from {
+    opacity: 0;
+    transform: translateX(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.sidebar__section {
+  animation: entrarLateral 0.7s ease both;
+}
+
+.sidebar__section:nth-child(1) {
+  animation-delay: 0.2s;
+}
+
+.sidebar__section:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+.sidebar__section:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+
+/* 6. MOVIMIENTO REDUCIDO */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero::after,
+  .hero__eyebrow::before,
+  .project,
+  .sidebar__section {
+    animation: none !important;
+  }
+
+  .button::after {
+    display: none;
+  }
+}
+
+/* =========================================
+   FOTOGRAFÍA EN LA PRESENTACIÓN
+   ========================================= */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(200px, 270px);
+  align-items: center;
+  gap: 20px;
+
+  overflow: visible;
+  position: relative;
+}
+
+.hero__content {
+  min-width: 0;
+}
+
+/* Contenedor de la fotografía */
+
+.hero__portrait {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+
+  width: 100%;
+  max-width: 270px;
+  margin: 0 auto;
+}
+
+/* Imagen transparente */
+
+.hero__photo {
+  display: block;
+
+  width: 100%;
+  max-width: 270px;
+  max-height: 380px;
+  height: auto;
+
+  object-fit: contain;
+  object-position: center bottom;
+
+  filter: drop-shadow(
+    0 10px 18px rgba(73, 53, 47, 0.12)
+  );
+}
+
+/* Eliminamos el círculo decorativo anterior */
+
+.hero::after {
+  content: none;
+  animation: none;
+}
+
+/* =========================================
+   AJUSTES PARA TABLETS
+   ========================================= */
+
+@media (max-width: 900px) {
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(150px, 210px);
+    gap: 14px;
+  }
+
+  .hero__photo {
+    max-width: 210px;
+    max-height: 320px;
+  }
+
+  .hero__title {
+    font-size: clamp(30px, 3.8vw, 38px);
+  }
+
+}
+
+/* =========================================
+   AJUSTES PARA CELULARES
+   ========================================= */
+
+@media (max-width: 650px) {
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    text-align: center;
+  }
+
+  .hero__portrait {
+    grid-column: 1;
+    grid-row: 1;
+    max-width: 220px;
+    margin: 0 auto;
+  }
+
+  .hero__content {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .hero__photo {
+    max-width: 220px;
+    max-height: 300px;
+  }
+
+  .hero__description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero__actions {
+    justify-content: center;
+  }
+
+}
+
+/* =========================================
+   PALETA ROSE GOLD - PORTAFOLIO
+   Ajuste de identidad visual
+   ========================================= */
+
+:root {
+  --color-primary: #A76E67;
+  --color-secondary: #B98279;
+  --color-terracotta-dark: #80534E;
+  --color-light: #FBF6F2;
+  --color-dark: #493632;
+  --color-text: #75635E;
+  --color-border: #EAD9D2;
+  --color-white: #FFFDFC;
+
+  --shadow-soft: 0 4px 14px rgba(73, 54, 50, 0.06);
+  --shadow-hover: 0 8px 20px rgba(73, 54, 50, 0.11);
+}
+
+/* Fondo y textos generales */
+
+body {
+  background-color: var(--color-light);
+  color: var(--color-text);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--color-dark);
 }
 
 strong {
-  color: #A76E67;
+  color: var(--color-primary);
 }
 
-/* Enlaces */
 a {
-  color: #A76E67;
+  color: var(--color-primary);
 }
 
 a:hover {
-  color: #80534E;
+  color: var(--color-terracotta-dark);
 }
 
 /* Encabezado */
+
 .header {
-  background-color: #FFFDFC;
-  border-bottom: 1px solid #EAD9D2;
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
 }
 
-.header__name {
-  color: #493632;
+.header__name,
+.header__brand h1 {
+  color: var(--color-dark);
 }
 
 .header__tagline {
@@ -688,58 +1418,92 @@ a:hover {
 }
 
 /* Navegación */
+
 .nav__link {
   color: #604743;
 }
 
-.nav__link:hover,
+.nav__link:hover {
+  background-color: #EBD5CE;
+  color: var(--color-terracotta-dark);
+}
+
 .nav__link--active {
-  color: #A76E67;
+  background: linear-gradient(
+    135deg,
+    var(--color-terracotta-dark),
+    var(--color-primary)
+  );
+  color: #FFFFFF;
+  box-shadow: 0 3px 8px rgba(128, 83, 78, 0.15);
+}
+
+.nav__link--active:hover {
+  background: var(--color-terracotta-dark);
+  color: #FFFFFF;
+}
+
+/* Contenedor general */
+
+.portfolio-layout {
+  background: linear-gradient(
+    135deg,
+    #FBF6F2 0%,
+    #F8F0EC 55%,
+    #F3E7E1 100%
+  );
+
+  border-color: rgba(234, 217, 210, 0.8);
 }
 
 /* Presentación */
+
 .hero {
   background-color: #F3E7E1;
 }
 
 .hero__title {
-  color: #493632;
+  color: var(--color-dark);
 }
 
 .hero__subtitle {
-  color: #A76E67;
+  color: var(--color-primary);
 }
 
 .hero__description {
-  color: #75635E;
+  color: var(--color-text);
 }
 
 /* Botones */
+
 .button--primary {
-  background-color: #A76E67;
-  border-color: #A76E67;
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
   color: #FFFFFF;
 }
 
 .button--primary:hover {
-  background-color: #80534E;
-  border-color: #80534E;
+  background-color: var(--color-terracotta-dark);
+  border-color: var(--color-terracotta-dark);
+  color: #FFFFFF;
 }
 
 .button--secondary {
-  background-color: #FFFDFC;
-  color: #80534E;
-  border-color: #B98279;
+  background-color: var(--color-white);
+  color: var(--color-terracotta-dark);
+  border-color: var(--color-secondary);
 }
 
 .button--secondary:hover {
   background-color: #EBD5CE;
+  color: var(--color-terracotta-dark);
 }
 
 /* Filosofía */
+
 .quote {
   background-color: #F5EAE5;
-  border-left-color: #B98279;
+  border-left-color: var(--color-secondary);
 }
 
 .quote__text {
@@ -751,65 +1515,134 @@ a:hover {
 }
 
 /* Valores */
+
 .values__item {
-  background-color: #FFFDFC;
-  border-color: #EAD9D2;
+  background-color: var(--color-white);
+  border-color: var(--color-border);
 }
 
 .values__item:hover {
   background-color: #F3E7E1;
-  border-color: #B98279;
+  border-color: var(--color-secondary);
+}
+
+.values__item strong {
+  color: var(--color-terracotta-dark);
 }
 
 /* Proyectos */
+
 .projects {
   background-color: #F5EAE5;
 }
 
 .project {
-  background-color: #FFFDFC;
-  border-color: #EAD9D2;
+  background-color: var(--color-white);
+  border-color: var(--color-border);
 }
 
 .project:hover {
-  border-color: #B98279;
+  border-color: var(--color-secondary);
 }
 
 .project--featured {
-  border-color: #B98279;
+  border-color: var(--color-secondary);
 }
 
+.project__category,
 .project__badge {
-  background-color: #A76E67;
+  background-color: var(--color-primary);
   color: #FFFFFF;
+}
+
+.project__title {
+  color: var(--color-dark);
+}
+
+.project__subtitle {
+  color: var(--color-terracotta-dark);
+}
+
+.project__description,
+.project__learnings li {
+  color: var(--color-text);
 }
 
 .tag {
   background-color: #F3E3DD;
-  color: #80534E;
+  color: var(--color-terracotta-dark);
 }
 
-/* Herramientas */
-.skills {
-  background-color: #FBF6F2;
-}
+/* Habilidades y barras */
 
 .skill__name {
-  color: #80534E;
+  color: var(--color-dark);
+}
+
+.skill__status {
+  color: var(--color-terracotta-dark);
+}
+
+.skill__bar {
+  background-color: #EAD9D2;
+}
+
+.skill__progress {
+  background: linear-gradient(
+    90deg,
+    #A76E67,
+    #C9A77D
+  );
+}
+
+.skill__percentage {
+  color: #806E68;
+}
+
+/* Aprendizaje */
+
+.learning__item {
+  background-color: #F3E7E1;
+  color: #604743;
+}
+
+.learning__item:hover {
+  background-color: #EBD5CE;
 }
 
 /* Contacto */
-.contact {
-  background-color: #F3E7E1;
+
+.contact__method-title {
+  color: var(--color-dark);
 }
 
 .contact__link {
-  color: #80534E;
+  color: var(--color-terracotta-dark);
 }
 
-/* Footer */
+.contact__link:hover {
+  color: var(--color-primary);
+}
+
+/* Barra lateral */
+
+.sidebar {
+  background-color: rgba(255, 253, 252, 0.9);
+  border-color: var(--color-border);
+}
+
+.sidebar__eyebrow {
+  color: var(--color-terracotta-dark);
+}
+
+.sidebar__title {
+  color: var(--color-dark);
+}
+
+/* Pie de página */
+
 .footer {
-  background-color: #493632;
+  background-color: var(--color-dark);
   color: #FFFFFF;
 }
 
@@ -821,62 +1654,77 @@ a:hover {
   color: #EBD5CE;
 }
 
-.stat__number {
-  color: #B98279;
+.footer__copyright {
+  color: #E6D5CD;
 }
 
-.stat__label {
-  color: #806E68;
+.footer__credits {
+  color: #D9C8C0;
+}
+
+/* Respeto al movimiento reducido */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
 }
 
 /* =========================================
-   HABILIDADES - PALETA ROSE GOLD
+   MICROINTERACCIONES DE LOS BOTONES
    ========================================= */
 
-.skills {
-  background-color: #FBF6F2;
+.button {
+  transition:
+    transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
 }
 
-.skills__title {
-  color: #493632;
+/* Movimiento al pasar el cursor */
+
+@media (hover: hover) {
+
+  .button:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 9px 18px rgba(73, 54, 50, 0.16);
+  }
+
+  .button--primary:hover {
+    box-shadow: 0 10px 20px rgba(167, 110, 103, 0.25);
+  }
+
+  .button--secondary:hover {
+    background-color: #EBD5CE;
+  }
+
 }
 
-.skills__subtitle {
-  color: #806E68;
+/* Efecto al hacer clic */
+
+.button:active {
+  transform: translateY(0) scale(0.97);
+  box-shadow: var(--shadow-soft);
 }
 
-.skill__name {
-  color: #A76E67;
+/* Accesibilidad */
+
+.button:focus-visible {
+  outline: 3px solid var(--color-secondary);
+  outline-offset: 3px;
 }
 
-/* Fondo de las barras */
-.skill__bar {
-  background-color: #EAD9D2;
-}
+/* Respetar movimiento reducido */
 
-/* Progreso Rose Gold */
-.skill__progress {
-  background: linear-gradient(
-    90deg,
-    #A76E67,
-    #C9A77D
-  );
-}
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
 
-/* Porcentajes */
-.skill__percentage {
-  color: #806E68;
-}
-
-/* Sección de aprendizaje */
-.learning {
-  background-color: #F3E7E1;
-}
-
-.learning__title {
-  color: #80534E;
-}
-
-.learning__item {
-  color: #806E68;
+  .button:hover,
+  .button:active {
+    transform: none;
+  }
 }

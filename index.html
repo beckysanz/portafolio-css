@@ -12,7 +12,6 @@
 
 <body>
 
-  <!-- NAVEGACIÓN -->
   <header class="header">
     <div class="header__container">
       <nav class="nav" aria-label="Navegación principal">
@@ -31,7 +30,7 @@
 
     <div class="portfolio-layout">
 
-      <!-- PRIMERA COLUMNA: PRESENTACIÓN -->
+      <!-- COLUMNA IZQUIERDA: PRESENTACIÓN -->
       <section class="hero" id="inicio">
 
         <div class="hero__content">
@@ -66,7 +65,6 @@
 
         </div>
 
-        <!-- FOTOGRAFÍA -->
         <figure class="hero__portrait hero__portrait--small">
           <img
             src="assets/rebeca.png"
@@ -76,10 +74,9 @@
 
       </section>
 
-      <!-- SEGUNDA COLUMNA: APRENDIZAJE, HABILIDADES Y CONTACTO -->
+      <!-- COLUMNA DERECHA: APRENDIZAJE, HABILIDADES Y CONTACTO -->
       <aside class="sidebar">
 
-        <!-- APRENDIZAJE -->
         <section class="sidebar__section">
 
           <span class="sidebar__eyebrow">
@@ -100,7 +97,6 @@
 
         </section>
 
-        <!-- HABILIDADES -->
         <section class="sidebar__section" id="habilidades">
 
           <span class="sidebar__eyebrow">
@@ -111,7 +107,6 @@
             Mis habilidades
           </h2>
 
-          <!-- HTML5 -->
           <div class="skill">
 
             <div class="skill__header">
@@ -137,7 +132,6 @@
 
           </div>
 
-          <!-- CSS3 -->
           <div class="skill">
 
             <div class="skill__header">
@@ -163,7 +157,6 @@
 
           </div>
 
-          <!-- JAVASCRIPT -->
           <div class="skill">
 
             <div class="skill__header">
@@ -191,7 +184,6 @@
 
         </section>
 
-        <!-- CONTACTO -->
         <section class="sidebar__section contact" id="contacto">
 
           <span class="sidebar__eyebrow">
@@ -204,7 +196,6 @@
 
           <div class="contact__method">
             <h3 class="contact__method-title">📧 Email</h3>
-
             <a href="mailto:nohemusanchez@gmail.com" class="contact__link">
               nohemusanchez@gmail.com
             </a>
@@ -212,7 +203,6 @@
 
           <div class="contact__method">
             <h3 class="contact__method-title">💻 GitHub</h3>
-
             <a href="https://github.com/beckysanz" class="contact__link">
               @beckysanz
             </a>
@@ -220,7 +210,6 @@
 
           <div class="contact__method">
             <h3 class="contact__method-title">💼 LinkedIn</h3>
-
             <a href="https://linkedin.com/in/nohemusanchez" class="contact__link">
               /in/nohemusanchez
             </a>
@@ -230,233 +219,226 @@
 
       </aside>
 
-      <!-- CONTENIDO INFERIOR: OCUPA LAS DOS COLUMNAS -->
-      <div class="content-column" style="grid-column: 1 / -1;">
+      <!-- SOBRE MÍ: DEBAJO DE LA PRESENTACIÓN, SOLO COLUMNA IZQUIERDA -->
+      <section class="about" id="sobre-mi">
 
-        <!-- SOBRE MÍ -->
-        <section class="about" id="sobre-mi">
+        <h2 class="section-title">
+          Sobre mí
+        </h2>
 
-          <h2 class="section-title">
-            Sobre mí
-          </h2>
+        <p class="about__intro">
+          Creo que un buen sitio web debe combinar una identidad visual
+          atractiva con una estructura clara y funcional.
+        </p>
 
-          <p class="about__intro">
-            Creo que un buen sitio web debe combinar una identidad visual
-            atractiva con una estructura clara y funcional.
+        <p class="about__text">
+          Me gusta investigar, experimentar, analizar y encontrar
+          soluciones. Para mí, el diseño no se trata solamente de
+          utilizar herramientas, sino de comprender cómo funcionan
+          y aprovechar sus posibilidades para crear proyectos reales.
+        </p>
+
+        <blockquote class="quote">
+          <p class="quote__text">
+            "El buen diseño es obvio. El gran diseño es transparente.
+            Mi objetivo es crear sitios web que sean elegantes
+            y funcionales."
           </p>
 
-          <p class="about__text">
-            Me gusta investigar, experimentar, analizar y encontrar
-            soluciones. Para mí, el diseño no se trata solamente de
-            utilizar herramientas, sino de comprender cómo funcionan
-            y aprovechar sus posibilidades para crear proyectos reales.
+          <cite class="quote__author">
+            — Mi filosofía de diseño
+          </cite>
+        </blockquote>
+
+        <div class="values">
+
+          <h3 class="subsection-title">
+            Mis valores
+          </h3>
+
+          <ul class="values__list">
+
+            <li class="values__item">
+              <span class="values__icon">🎯</span>
+              <strong>Dedicación</strong>
+              <span>Atención al detalle en cada proyecto.</span>
+            </li>
+
+            <li class="values__item">
+              <span class="values__icon">📚</span>
+              <strong>Curiosidad</strong>
+              <span>Explorar nuevas ideas y posibilidades.</span>
+            </li>
+
+            <li class="values__item">
+              <span class="values__icon">🤝</span>
+              <strong>Colaboración</strong>
+              <span>Compartir ideas y perspectivas.</span>
+            </li>
+
+            <li class="values__item">
+              <span class="values__icon">💡</span>
+              <strong>Creatividad</strong>
+              <span>Buscar soluciones diferentes.</span>
+            </li>
+
+          </ul>
+
+        </div>
+
+      </section>
+
+      <!-- PROYECTOS: DEBAJO DE LAS DOS COLUMNAS -->
+      <section class="projects" id="proyectos">
+
+        <div class="projects__container">
+
+          <h2 class="projects__title">Mis Proyectos</h2>
+
+          <p class="projects__description">
+            Una selección de proyectos web en los que he trabajado,
+            combinando estructura, diseño y creatividad.
           </p>
 
-          <blockquote class="quote">
-            <p class="quote__text">
-              "El buen diseño es obvio. El gran diseño es transparente.
-              Mi objetivo es crear sitios web que sean elegantes
-              y funcionales."
-            </p>
+          <div class="projects__grid">
 
-            <cite class="quote__author">
-              — Mi filosofía de diseño
-            </cite>
-          </blockquote>
+            <article class="project">
 
-          <div class="values">
+              <h3 class="project__title">Mi sitio web personal</h3>
 
-            <h3 class="subsection-title">
-              Mis valores
-            </h3>
+              <p class="project__description">
+                Proyecto web personal creado para presentar mi presencia
+                en internet. Publicado mediante GitHub Pages.
+              </p>
 
-            <ul class="values__list">
+              <h4 class="project__subtitle">Tecnologías:</h4>
 
-              <li class="values__item">
-                <span class="values__icon">🎯</span>
-                <strong>Dedicación</strong>
-                <span>Atención al detalle en cada proyecto.</span>
-              </li>
+              <div class="project__technologies">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+              </div>
 
-              <li class="values__item">
-                <span class="values__icon">📚</span>
-                <strong>Curiosidad</strong>
-                <span>Explorar nuevas ideas y posibilidades.</span>
-              </li>
+              <div class="project__links">
+                <a href="https://beckysanz.github.io/"
+                   class="project__link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Ver proyecto
+                </a>
 
-              <li class="values__item">
-                <span class="values__icon">🤝</span>
-                <strong>Colaboración</strong>
-                <span>Compartir ideas y perspectivas.</span>
-              </li>
+                <a href="https://github.com/beckysanz/beckysanz.github.io"
+                   class="project__link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Ver código
+                </a>
+              </div>
 
-              <li class="values__item">
-                <span class="values__icon">💡</span>
-                <strong>Creatividad</strong>
-                <span>Buscar soluciones diferentes.</span>
-              </li>
+            </article>
 
-            </ul>
+            <article class="project project--featured">
+
+              <span class="project__badge">Destacado</span>
+
+              <h3 class="project__title">Portafolio de diseño web</h3>
+
+              <p class="project__description">
+                Diseño y desarrollo de mi portafolio web. Un espacio
+                para presentar mis proyectos, conocimientos y enfoque
+                en diseño y desarrollo web.
+              </p>
+
+              <h4 class="project__subtitle">Características:</h4>
+
+              <ul class="project__learnings">
+                <li>Estructura semántica con HTML5</li>
+                <li>Estilos organizados con CSS3</li>
+                <li>Diseño adaptable a diferentes pantallas</li>
+                <li>Distribución mediante Grid y Flexbox</li>
+                <li>Animaciones y transiciones CSS</li>
+              </ul>
+
+              <div class="project__technologies">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">BEM</span>
+              </div>
+
+              <div class="project__links">
+                <a href="https://beckysanz.github.io/portafolio-css/"
+                   class="project__link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Ver proyecto
+                </a>
+
+                <a href="https://github.com/beckysanz/portafolio-css"
+                   class="project__link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Ver código
+                </a>
+              </div>
+
+            </article>
+
+            <article class="project">
+
+              <h3 class="project__title">Ookini - Specialty Coffee</h3>
+
+              <p class="project__description">
+                Diseño y desarrollo de un sitio web para una cafetería
+                especializada en café de origen y métodos de preparación
+                artesanal. El proyecto presenta la identidad de la cafetería,
+                sus métodos de preparación —V60, Kyoto Drip, Siphon y
+                French Press— y una sección de reservaciones, combinando
+                una estructura organizada con una experiencia visual pensada
+                para transmitir la esencia del café de especialidad.
+              </p>
+
+              <h4 class="project__subtitle">Enfoque:</h4>
+
+              <ul class="project__learnings">
+                <li>Tipografía legible</li>
+                <li>Espaciado correcto</li>
+                <li>Jerarquía visual</li>
+                <li>Colores accesibles</li>
+                <li>Layout de contenido</li>
+              </ul>
+
+              <div class="project__technologies">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Tipografía</span>
+              </div>
+
+              <div class="project__links">
+                <a href="https://ookini-seven-indol.vercel.app/"
+                   class="project__link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Ver proyecto
+                </a>
+
+                <a href="https://github.com/beckysanz/Ookini"
+                   class="project__link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Ver código
+                </a>
+              </div>
+
+            </article>
+
           </div>
+        </div>
 
-        </section>
-
-        <!-- PROYECTOS -->
-        <section class="projects" id="proyectos">
-          <div class="projects__container">
-
-            <h2 class="projects__title">Mis Proyectos</h2>
-
-            <p class="projects__description">
-              Una selección de proyectos web en los que he trabajado,
-              combinando estructura, diseño y creatividad.
-            </p>
-
-            <div class="projects__grid">
-
-              <!-- PROYECTO 1: SITIO WEB PERSONAL -->
-              <article class="project">
-
-                <h3 class="project__title">Mi sitio web personal</h3>
-
-                <p class="project__description">
-                  Proyecto web personal creado para presentar mi presencia
-                  en internet. Publicado mediante GitHub Pages.
-                </p>
-
-                <h4 class="project__subtitle">Tecnologías:</h4>
-
-                <div class="project__technologies">
-                  <span class="tag">HTML5</span>
-                  <span class="tag">CSS3</span>
-                </div>
-
-                <div class="project__links">
-                  <a href="https://beckysanz.github.io/"
-                     class="project__link"
-                     target="_blank"
-                     rel="noopener noreferrer">
-                    Ver proyecto
-                  </a>
-
-                  <a href="https://github.com/beckysanz/beckysanz.github.io"
-                     class="project__link"
-                     target="_blank"
-                     rel="noopener noreferrer">
-                    Ver código
-                  </a>
-                </div>
-
-              </article>
-
-              <!-- PROYECTO 2: PORTAFOLIO CSS -->
-              <article class="project project--featured">
-
-                <span class="project__badge">Destacado</span>
-
-                <h3 class="project__title">Portafolio de diseño web</h3>
-
-                <p class="project__description">
-                  Diseño y desarrollo de mi portafolio web. Un espacio
-                  para presentar mis proyectos, conocimientos y enfoque
-                  en diseño y desarrollo web.
-                </p>
-
-                <h4 class="project__subtitle">Características:</h4>
-
-                <ul class="project__learnings">
-                  <li>Estructura semántica con HTML5</li>
-                  <li>Estilos organizados con CSS3</li>
-                  <li>Diseño adaptable a diferentes pantallas</li>
-                  <li>Distribución mediante Grid y Flexbox</li>
-                  <li>Animaciones y transiciones CSS</li>
-                </ul>
-
-                <div class="project__technologies">
-                  <span class="tag">HTML5</span>
-                  <span class="tag">CSS3</span>
-                  <span class="tag">BEM</span>
-                </div>
-
-                <div class="project__links">
-                  <a href="https://beckysanz.github.io/portafolio-css/"
-                     class="project__link"
-                     target="_blank"
-                     rel="noopener noreferrer">
-                    Ver proyecto
-                  </a>
-
-                  <a href="https://github.com/beckysanz/portafolio-css"
-                     class="project__link"
-                     target="_blank"
-                     rel="noopener noreferrer">
-                    Ver código
-                  </a>
-                </div>
-
-              </article>
-
-              <!-- PROYECTO 3: OOKINI -->
-              <article class="project">
-
-                <h3 class="project__title">Ookini - Specialty Coffee</h3>
-
-                <p class="project__description">
-                  Diseño y desarrollo de un sitio web para una cafetería
-                  especializada en café de origen y métodos de preparación
-                  artesanal. El proyecto presenta la identidad de la cafetería,
-                  sus métodos de preparación —V60, Kyoto Drip, Siphon y
-                  French Press— y una sección de reservaciones, combinando
-                  una estructura organizada con una experiencia visual pensada
-                  para transmitir la esencia del café de especialidad.
-                </p>
-
-                <h4 class="project__subtitle">Enfoque:</h4>
-
-                <ul class="project__learnings">
-                  <li>Tipografía legible</li>
-                  <li>Espaciado correcto</li>
-                  <li>Jerarquía visual</li>
-                  <li>Colores accesibles</li>
-                  <li>Layout de contenido</li>
-                </ul>
-
-                <div class="project__technologies">
-                  <span class="tag">HTML5</span>
-                  <span class="tag">CSS3</span>
-                  <span class="tag">Tipografía</span>
-                </div>
-
-                <div class="project__links">
-                  <a href="https://ookini-seven-indol.vercel.app/"
-                     class="project__link"
-                     target="_blank"
-                     rel="noopener noreferrer">
-                    Ver proyecto
-                  </a>
-
-                  <a href="https://github.com/beckysanz/Ookini"
-                     class="project__link"
-                     target="_blank"
-                     rel="noopener noreferrer">
-                    Ver código
-                  </a>
-                </div>
-
-              </article>
-
-            </div>
-          </div>
-        </section>
-
-      </div>
-      <!-- FIN CONTENIDO INFERIOR -->
+      </section>
 
     </div>
 
   </main>
 
-  <!-- FOOTER -->
   <footer class="footer">
     <div class="footer__container">
 

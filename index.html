@@ -31,53 +31,207 @@
 
     <div class="portfolio-layout">
 
-      <!-- COLUMNA IZQUIERDA -->
-      <div class="content-column">
+      <!-- PRIMERA COLUMNA: PRESENTACIÓN -->
+      <section class="hero" id="inicio">
 
-        <!-- PRESENTACIÓN -->
-        <section class="hero" id="inicio">
+        <div class="hero__content">
 
-          <div class="hero__content">
+          <span class="hero__eyebrow">
+            DISEÑO Y DESARROLLO WEB
+          </span>
 
-            <span class="hero__eyebrow">
-              DISEÑO Y DESARROLLO WEB
-            </span>
+          <h1 class="hero__title">
+            ¡Hola! Soy Rebeca Sánchez
+          </h1>
 
-            <h1 class="hero__title">
-              ¡Hola! Soy Rebeca Sánchez
-            </h1>
+          <p class="hero__subtitle">
+            Diseño web con creatividad y propósito
+          </p>
 
-            <p class="hero__subtitle">
-              Diseño web con creatividad y propósito
-            </p>
+          <p class="hero__description">
+            Me gusta transformar ideas en experiencias web elegantes,
+            funcionales y fáciles de utilizar. Cada proyecto es una
+            oportunidad para combinar diseño, estructura y creatividad.
+          </p>
 
-            <p class="hero__description">
-              Me gusta transformar ideas en experiencias web elegantes,
-              funcionales y fáciles de utilizar. Cada proyecto es una
-              oportunidad para combinar diseño, estructura y creatividad.
-            </p>
+          <div class="hero__actions">
+            <a href="#proyectos" class="button button--primary">
+              Ver mis proyectos
+            </a>
 
-            <div class="hero__actions">
-              <a href="#proyectos" class="button button--primary">
-                Ver mis proyectos
-              </a>
+            <a href="#contacto" class="button button--secondary">
+              Contáctame
+            </a>
+          </div>
 
-              <a href="#contacto" class="button button--secondary">
-                Contáctame
-              </a>
+        </div>
+
+        <!-- FOTOGRAFÍA -->
+        <figure class="hero__portrait hero__portrait--small">
+          <img
+            src="assets/rebeca.png"
+            alt="Retrato de Rebeca Sánchez"
+            class="hero__photo">
+        </figure>
+
+      </section>
+
+      <!-- SEGUNDA COLUMNA: APRENDIZAJE, HABILIDADES Y CONTACTO -->
+      <aside class="sidebar">
+
+        <!-- APRENDIZAJE -->
+        <section class="sidebar__section">
+
+          <span class="sidebar__eyebrow">
+            EN CONSTANTE EXPLORACIÓN
+          </span>
+
+          <h2 class="sidebar__title">
+            Aprendizaje
+          </h2>
+
+          <ul class="learning__list">
+            <li class="learning__item">Flexbox y Grid Layout</li>
+            <li class="learning__item">Animaciones CSS</li>
+            <li class="learning__item">Diseño responsive</li>
+            <li class="learning__item">Accesibilidad web</li>
+            <li class="learning__item">Buenas prácticas</li>
+          </ul>
+
+        </section>
+
+        <!-- HABILIDADES -->
+        <section class="sidebar__section" id="habilidades">
+
+          <span class="sidebar__eyebrow">
+            CONOCIMIENTOS
+          </span>
+
+          <h2 class="sidebar__title">
+            Mis habilidades
+          </h2>
+
+          <!-- HTML5 -->
+          <div class="skill">
+
+            <div class="skill__header">
+              <h3 class="skill__name">HTML5</h3>
+              <span class="skill__status">Completado</span>
             </div>
+
+            <div
+              class="skill__bar"
+              role="progressbar"
+              aria-label="Curso de HTML5 completado"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="100">
+
+              <div class="skill__progress skill__progress--html"></div>
+
+            </div>
+
+            <span class="skill__percentage">
+              100% · Curso finalizado
+            </span>
 
           </div>
 
-          <!-- FOTOGRAFÍA -->
-          <figure class="hero__portrait hero__portrait--small">
-            <img
-              src="assets/rebeca.png"
-              alt="Retrato de Rebeca Sánchez"
-              class="hero__photo">
-          </figure>
+          <!-- CSS3 -->
+          <div class="skill">
+
+            <div class="skill__header">
+              <h3 class="skill__name">CSS3</h3>
+              <span class="skill__status">Completado</span>
+            </div>
+
+            <div
+              class="skill__bar"
+              role="progressbar"
+              aria-label="Curso de CSS3 completado"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="100">
+
+              <div class="skill__progress skill__progress--css"></div>
+
+            </div>
+
+            <span class="skill__percentage">
+              100% · Curso finalizado
+            </span>
+
+          </div>
+
+          <!-- JAVASCRIPT -->
+          <div class="skill">
+
+            <div class="skill__header">
+              <h3 class="skill__name">JavaScript</h3>
+              <span class="skill__status">Próximo</span>
+            </div>
+
+            <div
+              class="skill__bar"
+              role="progressbar"
+              aria-label="Curso de JavaScript pendiente"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="0">
+
+              <div class="skill__progress skill__progress--js"></div>
+
+            </div>
+
+            <span class="skill__percentage">
+              Por comenzar
+            </span>
+
+          </div>
 
         </section>
+
+        <!-- CONTACTO -->
+        <section class="sidebar__section contact" id="contacto">
+
+          <span class="sidebar__eyebrow">
+            HABLEMOS
+          </span>
+
+          <h2 class="sidebar__title">
+            Contacto
+          </h2>
+
+          <div class="contact__method">
+            <h3 class="contact__method-title">📧 Email</h3>
+
+            <a href="mailto:nohemusanchez@gmail.com" class="contact__link">
+              nohemusanchez@gmail.com
+            </a>
+          </div>
+
+          <div class="contact__method">
+            <h3 class="contact__method-title">💻 GitHub</h3>
+
+            <a href="https://github.com/beckysanz" class="contact__link">
+              @beckysanz
+            </a>
+          </div>
+
+          <div class="contact__method">
+            <h3 class="contact__method-title">💼 LinkedIn</h3>
+
+            <a href="https://linkedin.com/in/nohemusanchez" class="contact__link">
+              /in/nohemusanchez
+            </a>
+          </div>
+
+        </section>
+
+      </aside>
+
+      <!-- CONTENIDO INFERIOR: OCUPA LAS DOS COLUMNAS -->
+      <div class="content-column" style="grid-column: 1 / -1;">
 
         <!-- SOBRE MÍ -->
         <section class="about" id="sobre-mi">
@@ -296,162 +450,7 @@
         </section>
 
       </div>
-      <!-- FIN COLUMNA IZQUIERDA -->
-
-      <!-- COLUMNA DERECHA -->
-      <aside class="sidebar">
-
-        <!-- APRENDIZAJE -->
-        <section class="sidebar__section">
-
-          <span class="sidebar__eyebrow">
-            EN CONSTANTE EXPLORACIÓN
-          </span>
-
-          <h2 class="sidebar__title">
-            Aprendizaje
-          </h2>
-
-          <ul class="learning__list">
-            <li class="learning__item">Flexbox y Grid Layout</li>
-            <li class="learning__item">Animaciones CSS</li>
-            <li class="learning__item">Diseño responsive</li>
-            <li class="learning__item">Accesibilidad web</li>
-            <li class="learning__item">Buenas prácticas</li>
-          </ul>
-
-        </section>
-
-        <!-- HABILIDADES -->
-        <section class="sidebar__section" id="habilidades">
-
-          <span class="sidebar__eyebrow">
-            CONOCIMIENTOS
-          </span>
-
-          <h2 class="sidebar__title">
-            Mis habilidades
-          </h2>
-
-          <!-- HTML5 -->
-          <div class="skill">
-
-            <div class="skill__header">
-              <h3 class="skill__name">HTML5</h3>
-              <span class="skill__status">Completado</span>
-            </div>
-
-            <div
-              class="skill__bar"
-              role="progressbar"
-              aria-label="Curso de HTML5 completado"
-              aria-valuemin="0"
-              aria-valuemax="100"
-              aria-valuenow="100">
-
-              <div class="skill__progress skill__progress--html"></div>
-
-            </div>
-
-            <span class="skill__percentage">
-              100% · Curso finalizado
-            </span>
-
-          </div>
-
-          <!-- CSS3 -->
-          <div class="skill">
-
-            <div class="skill__header">
-              <h3 class="skill__name">CSS3</h3>
-              <span class="skill__status">Completado</span>
-            </div>
-
-            <div
-              class="skill__bar"
-              role="progressbar"
-              aria-label="Curso de CSS3 completado"
-              aria-valuemin="0"
-              aria-valuemax="100"
-              aria-valuenow="100">
-
-              <div class="skill__progress skill__progress--css"></div>
-
-            </div>
-
-            <span class="skill__percentage">
-              100% · Curso finalizado
-            </span>
-
-          </div>
-
-          <!-- JAVASCRIPT -->
-          <div class="skill">
-
-            <div class="skill__header">
-              <h3 class="skill__name">JavaScript</h3>
-              <span class="skill__status">Próximo</span>
-            </div>
-
-            <div
-              class="skill__bar"
-              role="progressbar"
-              aria-label="Curso de JavaScript pendiente"
-              aria-valuemin="0"
-              aria-valuemax="100"
-              aria-valuenow="0">
-
-              <div class="skill__progress skill__progress--js"></div>
-
-            </div>
-
-            <span class="skill__percentage">
-              Por comenzar
-            </span>
-
-          </div>
-
-        </section>
-
-        <!-- CONTACTO -->
-        <section class="sidebar__section contact" id="contacto">
-
-          <span class="sidebar__eyebrow">
-            HABLEMOS
-          </span>
-
-          <h2 class="sidebar__title">
-            Contacto
-          </h2>
-
-          <div class="contact__method">
-            <h3 class="contact__method-title">📧 Email</h3>
-
-            <a href="mailto:nohemusanchez@gmail.com" class="contact__link">
-              nohemusanchez@gmail.com
-            </a>
-          </div>
-
-          <div class="contact__method">
-            <h3 class="contact__method-title">💻 GitHub</h3>
-
-            <a href="https://github.com/beckysanz" class="contact__link">
-              @beckysanz
-            </a>
-          </div>
-
-          <div class="contact__method">
-            <h3 class="contact__method-title">💼 LinkedIn</h3>
-
-            <a href="https://linkedin.com/in/nohemusanchez" class="contact__link">
-              /in/nohemusanchez
-            </a>
-          </div>
-
-        </section>
-
-      </aside>
-      <!-- FIN COLUMNA DERECHA -->
+      <!-- FIN CONTENIDO INFERIOR -->
 
     </div>
 

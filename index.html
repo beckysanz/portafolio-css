@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -30,53 +29,127 @@
 
     <div class="portfolio-layout">
 
-      <!-- COLUMNA IZQUIERDA: PRESENTACIÓN -->
-      <section class="hero" id="inicio">
+      <!-- COLUMNA IZQUIERDA: PRESENTACIÓN Y SOBRE MÍ -->
+      <div class="content-column">
 
-        <div class="hero__content">
+        <section class="hero" id="inicio">
 
-          <span class="hero__eyebrow">
-            DISEÑO Y DESARROLLO WEB
-          </span>
+          <div class="hero__content">
 
-          <h1 class="hero__title">
-            ¡Hola! Soy Rebeca Sánchez
-          </h1>
+            <span class="hero__eyebrow">
+              DISEÑO Y DESARROLLO WEB
+            </span>
 
-          <p class="hero__subtitle">
-            Diseño web con creatividad y propósito
-          </p>
+            <h1 class="hero__title">
+              ¡Hola! Soy Rebeca Sánchez
+            </h1>
 
-          <p class="hero__description">
-            Me gusta transformar ideas en experiencias web elegantes,
-            funcionales y fáciles de utilizar. Cada proyecto es una
-            oportunidad para combinar diseño, estructura y creatividad.
-          </p>
+            <p class="hero__subtitle">
+              Diseño web con creatividad y propósito
+            </p>
 
-          <div class="hero__actions">
-            <a href="#proyectos" class="button button--primary">
-              Ver mis proyectos
-            </a>
+            <p class="hero__description">
+              Me gusta transformar ideas en experiencias web elegantes,
+              funcionales y fáciles de utilizar. Cada proyecto es una
+              oportunidad para combinar diseño, estructura y creatividad.
+            </p>
 
-            <a href="#contacto" class="button button--secondary">
-              Contáctame
-            </a>
+            <div class="hero__actions">
+              <a href="#proyectos" class="button button--primary">
+                Ver mis proyectos
+              </a>
+
+              <a href="#contacto" class="button button--secondary">
+                Contáctame
+              </a>
+            </div>
+
           </div>
 
-        </div>
+          <figure class="hero__portrait">
+            <img
+              src="assets/rebeca.png"
+              alt="Retrato de Rebeca Sánchez"
+              class="hero__photo">
+          </figure>
 
-        <figure class="hero__portrait hero__portrait--small">
-          <img
-            src="assets/rebeca.png"
-            alt="Retrato de Rebeca Sánchez"
-            class="hero__photo">
-        </figure>
+        </section>
 
-      </section>
+        <!-- SOBRE MÍ: DEBAJO DE LA PRESENTACIÓN -->
+        <section class="about" id="sobre-mi">
+
+          <h2 class="section-title">
+            Sobre mí
+          </h2>
+
+          <p class="about__intro">
+            Creo que un buen sitio web debe combinar una identidad visual
+            atractiva con una estructura clara y funcional.
+          </p>
+
+          <p class="about__text">
+            Me gusta investigar, experimentar, analizar y encontrar
+            soluciones. Para mí, el diseño no se trata solamente de
+            utilizar herramientas, sino de comprender cómo funcionan
+            y aprovechar sus posibilidades para crear proyectos reales.
+          </p>
+
+          <blockquote class="quote">
+            <p class="quote__text">
+              "El buen diseño es obvio. El gran diseño es transparente.
+              Mi objetivo es crear sitios web que sean elegantes
+              y funcionales."
+            </p>
+
+            <cite class="quote__author">
+              — Mi filosofía de diseño
+            </cite>
+          </blockquote>
+
+          <div class="values">
+
+            <h3 class="subsection-title">
+              Mis valores
+            </h3>
+
+            <ul class="values__list">
+
+              <li class="values__item">
+                <span class="values__icon">🎯</span>
+                <strong>Dedicación</strong>
+                <span>Atención al detalle en cada proyecto.</span>
+              </li>
+
+              <li class="values__item">
+                <span class="values__icon">📚</span>
+                <strong>Curiosidad</strong>
+                <span>Explorar nuevas ideas y posibilidades.</span>
+              </li>
+
+              <li class="values__item">
+                <span class="values__icon">🤝</span>
+                <strong>Colaboración</strong>
+                <span>Compartir ideas y perspectivas.</span>
+              </li>
+
+              <li class="values__item">
+                <span class="values__icon">💡</span>
+                <strong>Creatividad</strong>
+                <span>Buscar soluciones diferentes.</span>
+              </li>
+
+            </ul>
+
+          </div>
+
+        </section>
+
+      </div>
 
       <!-- COLUMNA DERECHA: APRENDIZAJE, HABILIDADES Y CONTACTO -->
       <aside class="sidebar">
 
+        <!-- APRENDIZAJE -->
         <section class="sidebar__section">
 
           <span class="sidebar__eyebrow">
@@ -97,6 +170,7 @@
 
         </section>
 
+        <!-- MIS HABILIDADES -->
         <section class="sidebar__section" id="habilidades">
 
           <span class="sidebar__eyebrow">
@@ -184,6 +258,7 @@
 
         </section>
 
+        <!-- CONTACTO -->
         <section class="sidebar__section contact" id="contacto">
 
           <span class="sidebar__eyebrow">
@@ -218,75 +293,6 @@
         </section>
 
       </aside>
-
-      <!-- SOBRE MÍ: DEBAJO DE LA PRESENTACIÓN, SOLO COLUMNA IZQUIERDA -->
-      <section class="about" id="sobre-mi">
-
-        <h2 class="section-title">
-          Sobre mí
-        </h2>
-
-        <p class="about__intro">
-          Creo que un buen sitio web debe combinar una identidad visual
-          atractiva con una estructura clara y funcional.
-        </p>
-
-        <p class="about__text">
-          Me gusta investigar, experimentar, analizar y encontrar
-          soluciones. Para mí, el diseño no se trata solamente de
-          utilizar herramientas, sino de comprender cómo funcionan
-          y aprovechar sus posibilidades para crear proyectos reales.
-        </p>
-
-        <blockquote class="quote">
-          <p class="quote__text">
-            "El buen diseño es obvio. El gran diseño es transparente.
-            Mi objetivo es crear sitios web que sean elegantes
-            y funcionales."
-          </p>
-
-          <cite class="quote__author">
-            — Mi filosofía de diseño
-          </cite>
-        </blockquote>
-
-        <div class="values">
-
-          <h3 class="subsection-title">
-            Mis valores
-          </h3>
-
-          <ul class="values__list">
-
-            <li class="values__item">
-              <span class="values__icon">🎯</span>
-              <strong>Dedicación</strong>
-              <span>Atención al detalle en cada proyecto.</span>
-            </li>
-
-            <li class="values__item">
-              <span class="values__icon">📚</span>
-              <strong>Curiosidad</strong>
-              <span>Explorar nuevas ideas y posibilidades.</span>
-            </li>
-
-            <li class="values__item">
-              <span class="values__icon">🤝</span>
-              <strong>Colaboración</strong>
-              <span>Compartir ideas y perspectivas.</span>
-            </li>
-
-            <li class="values__item">
-              <span class="values__icon">💡</span>
-              <strong>Creatividad</strong>
-              <span>Buscar soluciones diferentes.</span>
-            </li>
-
-          </ul>
-
-        </div>
-
-      </section>
 
       <!-- PROYECTOS: DEBAJO DE LAS DOS COLUMNAS -->
       <section class="projects" id="proyectos">

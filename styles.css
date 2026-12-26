@@ -1,6 +1,6 @@
 
 /* =========================================
-   1. PALETA TERRACOTA
+   1. PALETA DE COLORES
    ========================================= */
 
 :root {
@@ -40,10 +40,7 @@ body {
   background-color: var(--color-light);
 }
 
-h1,
-h2,
-h3,
-h4 {
+h1, h2, h3, h4 {
   color: var(--color-dark);
   line-height: 1.2;
 }
@@ -67,12 +64,13 @@ strong {
 
 
 /* =========================================
-   3. HEADER Y NAVEGACIÓN
+   3. NAVEGACIÓN
    ========================================= */
 
 .header {
   padding: 10px 0;
-  background-color: var(--color-light);
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .header__container {
@@ -113,14 +111,8 @@ strong {
     var(--color-terracotta-dark),
     var(--color-primary)
   );
-
   color: #FFFFFF;
   box-shadow: 0 3px 8px rgba(140, 73, 56, 0.15);
-}
-
-.nav__link--active:hover {
-  color: #FFFFFF;
-  background: var(--color-terracotta-dark);
 }
 
 
@@ -136,7 +128,7 @@ strong {
 
 
 /* =========================================
-   5. GRID GENERAL DEL PORTAFOLIO
+   5. DISTRIBUCIÓN DE LAS DOS COLUMNAS
    ========================================= */
 
 .portfolio-layout {
@@ -144,7 +136,7 @@ strong {
 
   grid-template-columns:
     minmax(0, 1.8fr)
-    minmax(260px, 0.9fr);
+    minmax(280px, 0.9fr);
 
   align-items: start;
   gap: 28px;
@@ -161,23 +153,35 @@ strong {
   border-radius: 16px;
 }
 
-/* COLUMNA IZQUIERDA */
+/* Columna izquierda */
 
 .content-column {
   display: flex;
   flex-direction: column;
-  gap: 38px;
+  gap: 28px;
   min-width: 0;
 }
 
 
 /* =========================================
-   6. PRESENTACIÓN
+   6. PRESENTACIÓN Y FOTOGRAFÍA
    ========================================= */
 
 .hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(230px, 270px);
+  align-items: center;
+  gap: 20px;
+
   padding: 26px 12px 32px;
   text-align: left;
+
+  background-color: #F3E5DF;
+  overflow: visible;
+}
+
+.hero__content {
+  min-width: 0;
 }
 
 .hero__eyebrow {
@@ -208,9 +212,36 @@ strong {
   margin-bottom: 26px;
 }
 
+/* Fotografía grande */
+
+.hero__portrait {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+
+  width: 100%;
+  max-width: 270px;
+  margin: 0 auto;
+}
+
+.hero__photo {
+  display: block;
+
+  width: 100%;
+  max-width: 270px;
+  height: 380px;
+
+  object-fit: contain;
+  object-position: center bottom;
+
+  filter: drop-shadow(
+    0 10px 18px rgba(73, 53, 47, 0.12)
+  );
+}
+
 
 /* =========================================
-   7. BOTONES CON FLEXBOX
+   7. BOTONES
    ========================================= */
 
 .hero__actions {
@@ -234,11 +265,7 @@ strong {
   text-align: center;
 
   cursor: pointer;
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease,
-    background-color 0.3s ease,
-    color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .button--primary {
@@ -252,27 +279,19 @@ strong {
   background-color: var(--color-terracotta-dark);
   border-color: var(--color-terracotta-dark);
   color: #FFFFFF;
-
   transform: translateY(-3px);
-  box-shadow: 0 7px 15px rgba(140, 73, 56, 0.2);
+  box-shadow: var(--shadow-hover);
 }
 
 .button--secondary {
-  background-color: transparent;
+  background-color: var(--color-white);
   border-color: var(--color-primary);
   color: var(--color-terracotta-dark);
 }
 
 .button--secondary:hover {
   background-color: #F3E2D9;
-  color: var(--color-terracotta-dark);
-
   transform: translateY(-2px);
-  box-shadow: var(--shadow-soft);
-}
-
-.button:active {
-  transform: scale(0.97);
 }
 
 
@@ -303,7 +322,7 @@ strong {
 
 
 /* =========================================
-   9. FILOSOFÍA
+   9. FILOSOFÍA DE DISEÑO
    ========================================= */
 
 .quote {
@@ -339,7 +358,7 @@ strong {
 
 
 /* =========================================
-   10. VALORES CON GRID
+   10. VALORES
    ========================================= */
 
 .values__list {
@@ -360,10 +379,7 @@ strong {
   border: 1px solid var(--color-border);
   border-radius: 9px;
 
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease,
-    border-color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .values__item:hover {
@@ -375,11 +391,6 @@ strong {
 .values__icon {
   display: inline-block;
   font-size: 21px;
-  transition: transform 0.3s ease;
-}
-
-.values__item:hover .values__icon {
-  transform: rotate(-8deg) scale(1.12);
 }
 
 .values__item strong {
@@ -395,11 +406,208 @@ strong {
 
 
 /* =========================================
-   11. PROYECTOS CON GRID
+   11. COLUMNA DERECHA
+   ========================================= */
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  min-width: 0;
+}
+
+/* Cada sección tiene su propio contenedor */
+
+.sidebar__section {
+  padding: 24px;
+
+  background-color: rgba(255, 253, 252, 0.92);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+
+  box-shadow: var(--shadow-soft);
+}
+
+.sidebar__eyebrow {
+  display: block;
+  color: var(--color-terracotta-dark);
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.sidebar__title {
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+
+/* =========================================
+   12. APRENDIZAJE
+   ========================================= */
+
+.learning__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.learning__item {
+  padding: 9px 11px;
+
+  background-color: #F8EEE8;
+  border-radius: 6px;
+
+  color: var(--color-dark);
+  font-size: 13px;
+
+  transition: all 0.3s ease;
+}
+
+.learning__item:hover {
+  background-color: #F3E2D9;
+  transform: translateX(4px);
+}
+
+
+/* =========================================
+   13. HABILIDADES
+   ========================================= */
+
+.skill {
+  margin-bottom: 24px;
+}
+
+.skill:last-child {
+  margin-bottom: 0;
+}
+
+.skill__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.skill__name {
+  font-size: 15px;
+  color: var(--color-dark);
+  margin: 0;
+}
+
+.skill__status {
+  color: var(--color-terracotta-dark);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.skill__bar {
+  width: 100%;
+  height: 9px;
+
+  background-color: #EAD9D0;
+  border-radius: 20px;
+  overflow: hidden;
+
+  margin-bottom: 7px;
+}
+
+.skill__progress {
+  position: relative;
+  height: 100%;
+  width: var(--progress, 0%);
+
+  background: linear-gradient(
+    90deg,
+    var(--color-terracotta-dark),
+    var(--color-primary),
+    var(--color-secondary)
+  );
+
+  border-radius: 20px;
+  overflow: hidden;
+
+  animation: llenarBarra 1.5s ease-out both;
+}
+
+.skill__progress--html {
+  --progress: 100%;
+  animation-delay: 0.2s;
+}
+
+.skill__progress--css {
+  --progress: 100%;
+  animation-delay: 0.5s;
+}
+
+.skill__progress--js {
+  --progress: 0%;
+  animation-delay: 0.8s;
+}
+
+.skill__percentage {
+  display: block;
+  font-size: 11px;
+  color: var(--color-text);
+}
+
+
+/* =========================================
+   14. CONTACTO
+   ========================================= */
+
+.contact__method {
+  margin-bottom: 18px;
+  transition: transform 0.3s ease;
+}
+
+.contact__method:last-child {
+  margin-bottom: 0;
+}
+
+.contact__method:hover {
+  transform: translateX(3px);
+}
+
+.contact__method-title {
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: var(--color-dark);
+}
+
+.contact__link {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-terracotta-dark);
+  overflow-wrap: anywhere;
+}
+
+.contact__link:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+
+/* =========================================
+   15. PROYECTOS
    ========================================= */
 
 .projects {
+  grid-column: 1 / -1;
+  min-width: 0;
   padding: 10px 12px;
+}
+
+.projects__container {
+  width: 100%;
+}
+
+.projects__title {
+  font-size: 27px;
+  margin-bottom: 14px;
 }
 
 .projects__description {
@@ -410,14 +618,14 @@ strong {
 
 .projects__grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+ grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: stretch;
   gap: 16px;
 }
 
 
 /* =========================================
-   12. TARJETAS DE PROYECTOS
+   16. TARJETAS DE PROYECTOS
    ========================================= */
 
 .project {
@@ -433,11 +641,7 @@ strong {
   border-radius: 10px;
 
   box-shadow: var(--shadow-soft);
-
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease,
-    border-color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .project:hover {
@@ -450,17 +654,18 @@ strong {
   border: 2px solid var(--color-primary);
 }
 
-.project__category {
-  color: var(--color-terracotta-dark);
-  font-weight: bold;
-  font-size: 10px;
-  letter-spacing: 1px;
-
+.project__badge {
+  display: inline-block;
   padding: 5px 9px;
   margin-bottom: 13px;
 
-  background-color: #F3E2D9;
+  color: #FFFFFF;
+  background-color: var(--color-primary);
+
   border-radius: 5px;
+  font-size: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
 }
 
 .project__title {
@@ -496,7 +701,6 @@ strong {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-
   margin-top: auto;
   margin-bottom: 16px;
 }
@@ -537,201 +741,7 @@ strong {
 
 
 /* =========================================
-   13. COLUMNA SECUNDARIA
-   ========================================= */
-
-.sidebar {
-  display: flex;
-  flex-direction: column;
-  gap: 22px;
-
-  min-width: 0;
-  padding: 24px;
-
-  background-color: rgba(255, 253, 252, 0.82);
-  border: 1px solid rgba(234, 217, 208, 0.9);
-  border-radius: 12px;
-
-  box-shadow: var(--shadow-soft);
-}
-
-.sidebar__section {
-  padding-bottom: 22px;
-  border-bottom: 1px solid var(--color-border);
-}
-
-.sidebar__section:last-child {
-  border-bottom: none;
-  padding-bottom: 0;
-}
-
-.sidebar__eyebrow {
-  display: block;
-  color: var(--color-terracotta-dark);
-  font-size: 10px;
-  font-weight: bold;
-  letter-spacing: 1.5px;
-  margin-bottom: 10px;
-}
-
-.sidebar__title {
-  font-size: 23px;
-  margin-bottom: 20px;
-}
-
-
-/* =========================================
-   14. HABILIDADES Y BARRAS DE PROGRESO
-   ========================================= */
-
-.skill {
-  margin-bottom: 24px;
-}
-
-.skill__header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 8px;
-}
-
-.skill__name {
-  font-size: 15px;
-  color: var(--color-dark);
-  margin: 0;
-}
-
-.skill__status {
-  color: var(--color-terracotta-dark);
-  font-size: 11px;
-  font-weight: 600;
-}
-
-/* Fondo de la barra */
-
-.skill__bar {
-  width: 100%;
-  height: 10px;
-
-  background-color: #EAD9D0;
-  border-radius: 20px;
-  overflow: hidden;
-
-  margin-bottom: 7px;
-}
-
-/* Parte animada de la barra */
-
-.skill__progress {
-  position: relative;
-  height: 100%;
-  width: 0;
-
-  background: linear-gradient(
-    90deg,
-    var(--color-terracotta-dark),
-    var(--color-primary),
-    var(--color-secondary)
-  );
-
-  border-radius: 20px;
-  overflow: hidden;
-
-  animation: llenarBarra 1.5s ease-out forwards;
-  animation-delay: var(--delay, 0s);
-}
-
-/* Porcentajes de cada curso */
-
-.skill__progress--html {
-  --progress: 100%;
-  --delay: 0.2s;
-}
-
-.skill__progress--css {
-  --progress: 100%;
-  --delay: 0.5s;
-}
-
-.skill__progress--js {
-  --progress: 0%;
-  --delay: 0.8s;
-}
-
-/* Texto debajo de las barras */
-
-.skill__percentage {
-  display: block;
-  font-size: 11px;
-  color: var(--color-text);
-}
-
-
-/* =========================================
-   15. APRENDIZAJE
-   ========================================= */
-
-.learning__list {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.learning__item {
-  padding: 9px 11px;
-
-  background-color: #F8EEE8;
-  border-radius: 6px;
-
-  color: var(--color-dark);
-  font-size: 13px;
-
-  transition:
-    background-color 0.3s ease,
-    transform 0.3s ease;
-}
-
-.learning__item:hover {
-  background-color: #F3E2D9;
-  transform: translateX(4px);
-}
-
-
-/* =========================================
-   16. CONTACTO
-   ========================================= */
-
-.contact__method {
-  margin-bottom: 18px;
-  transition: transform 0.3s ease;
-}
-
-.contact__method:hover {
-  transform: translateX(3px);
-}
-
-.contact__method-title {
-  font-size: 14px;
-  margin-bottom: 4px;
-  color: var(--color-dark);
-}
-
-.contact__link {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--color-terracotta-dark);
-  overflow-wrap: anywhere;
-}
-
-.contact__link:hover {
-  color: var(--color-primary);
-  text-decoration: underline;
-}
-
-
-/* =========================================
-   17. FOOTER
+   17. PIE DE PÁGINA
    ========================================= */
 
 .footer {
@@ -757,7 +767,6 @@ strong {
   align-items: center;
   flex-wrap: wrap;
   gap: 12px 22px;
-
   margin-bottom: 22px;
 }
 
@@ -786,10 +795,18 @@ strong {
 
 
 /* =========================================
-   18. ANIMACIONES CON KEYFRAMES
+   18. ANIMACIONES
    ========================================= */
 
-/* Aparición suave desde abajo */
+@keyframes llenarBarra {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: var(--progress, 0%);
+  }
+}
 
 @keyframes aparecerSuave {
   from {
@@ -803,32 +820,6 @@ strong {
   }
 }
 
-/* Llenado de las barras */
-
-@keyframes llenarBarra {
-  from {
-    width: 0;
-  }
-
-  to {
-    width: var(--progress);
-  }
-}
-
-/* Brillo que recorre las barras */
-
-@keyframes brilloBarra {
-  from {
-    transform: translateX(-100%);
-  }
-
-  to {
-    transform: translateX(100%);
-  }
-}
-
-/* Entrada del encabezado */
-
 @keyframes entrarDesdeArriba {
   from {
     opacity: 0;
@@ -840,11 +831,6 @@ strong {
     transform: translateY(0);
   }
 }
-
-
-/* =========================================
-   19. ANIMACIONES DE ENTRADA
-   ========================================= */
 
 .header {
   animation: entrarDesdeArriba 0.6s ease-out both;
@@ -858,14 +844,8 @@ strong {
   animation: aparecerSuave 0.7s ease-out 0.2s both;
 }
 
-
-/* =========================================
-   20. BRILLO DE LAS BARRAS
-   ========================================= */
-
 .skill__progress::after {
   content: "";
-
   position: absolute;
   top: 0;
   left: 0;
@@ -883,9 +863,19 @@ strong {
   animation: brilloBarra 1.2s ease-in-out 1.8s both;
 }
 
+@keyframes brilloBarra {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(100%);
+  }
+}
+
 
 /* =========================================
-   21. ESTADOS DE ACCESIBILIDAD
+   19. ACCESIBILIDAD
    ========================================= */
 
 a:focus-visible,
@@ -894,35 +884,52 @@ button:focus-visible {
   outline-offset: 3px;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 
 /* =========================================
-   22. RESPONSIVE - TABLETS
+   20. TABLETS
    ========================================= */
 
 @media (max-width: 900px) {
 
   .portfolio-layout {
-    grid-template-columns:
-      minmax(0, 1.4fr)
-      minmax(230px, 0.9fr);
-
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 0.85fr);
     gap: 18px;
     padding: 22px;
   }
 
-  .sidebar {
-    padding: 18px;
+  .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(170px, 220px);
+    gap: 14px;
   }
 
-  .projects__grid {
-    grid-template-columns: 1fr;
+  .hero__photo {
+    max-width: 220px;
+    height: 320px;
+  }
+
+  .hero__title {
+    font-size: clamp(30px, 3.8vw, 38px);
+  }
+
+  .sidebar__section {
+    padding: 18px;
   }
 
 }
 
 
 /* =========================================
-   23. RESPONSIVE - CELULARES
+   21. CELULARES
    ========================================= */
 
 @media (max-width: 650px) {
@@ -947,7 +954,7 @@ button:focus-visible {
   .portfolio-layout {
     grid-template-columns: 1fr;
     padding: 18px;
-    gap: 25px;
+    gap: 24px;
   }
 
   .content-column {
@@ -955,8 +962,26 @@ button:focus-visible {
   }
 
   .hero {
-    padding: 18px 6px 24px;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 20px 10px;
     text-align: center;
+  }
+
+  .hero__content {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .hero__portrait {
+    grid-column: 1;
+    grid-row: 1;
+    max-width: 220px;
+  }
+
+  .hero__photo {
+    max-width: 220px;
+    height: 300px;
   }
 
   .hero__title {
@@ -965,384 +990,6 @@ button:focus-visible {
 
   .hero__subtitle {
     font-size: 18px;
-  }
-
-  .hero__actions {
-    justify-content: center;
-  }
-
-  .about,
-  .projects {
-    padding: 8px 4px;
-  }
-
-  .values__list {
-    grid-template-columns: 1fr;
-  }
-
-  .projects__grid {
-    grid-template-columns: 1fr;
-  }
-
-  .sidebar {
-    width: 100%;
-  }
-
-  .footer {
-    margin-top: 18px;
-  }
-
-}
-
-
-/* =========================================
-   24. PANTALLAS MUY PEQUEÑAS
-   ========================================= */
-
-@media (max-width: 400px) {
-
-  .portfolio-layout {
-    padding: 13px;
-  }
-
-  .nav__link {
-    padding: 6px 8px;
-    font-size: 12px;
-  }
-
-  .hero__title {
-    font-size: 30px;
-  }
-
-  .hero__actions {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .hero__actions .button {
-    width: 100%;
-  }
-
-  .skill__status {
-    font-size: 10px;
-  }
-
-}
-
-
-/* =========================================
-   25. RESPETAR MOVIMIENTO REDUCIDO
-   ========================================= */
-
-@media (prefers-reduced-motion: reduce) {
-
-  *,
-  *::before,
-  *::after {
-    animation: none !important;
-    transition: none !important;
-    scroll-behavior: auto !important;
-  }
-
-  .skill__progress {
-    width: var(--progress);
-  }
-
-  .button:hover,
-  .project:hover,
-  .values__item:hover,
-  .learning__item:hover,
-  .contact__method:hover {
-    transform: none;
-  }
-
-}
-
-/* =========================================
-   MOVIMIENTO EXTRA - PORTAFOLIO
-   ========================================= */
-
-/* 1. ELEMENTO DECORATIVO FLOTANTE */
-
-.hero {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-}
-
-.hero::after {
-  content: "";
-  position: absolute;
-  top: -55px;
-  right: -45px;
-
-  width: 170px;
-  height: 170px;
-
-  border: 1px solid rgba(182, 106, 78, 0.25);
-  border-radius: 50%;
-
-  box-shadow:
-    0 0 0 16px rgba(182, 106, 78, 0.05),
-    0 0 0 32px rgba(182, 106, 78, 0.035);
-
-  pointer-events: none;
-  z-index: -1;
-
-  animation: flotarDecoracion 7s ease-in-out infinite;
-}
-
-@keyframes flotarDecoracion {
-  0%, 100% {
-    transform: translateY(0) rotate(0deg);
-  }
-
-  50% {
-    transform: translateY(14px) rotate(8deg);
-  }
-}
-
-
-/* 2. PUNTO ANIMADO EN LA PRESENTACIÓN */
-
-.hero__eyebrow::before {
-  content: "";
-  display: inline-block;
-
-  width: 7px;
-  height: 7px;
-
-  margin-right: 9px;
-  border-radius: 50%;
-
-  background-color: var(--color-primary);
-  vertical-align: middle;
-
-  animation: pulsoTerracota 2s ease-in-out infinite;
-}
-
-@keyframes pulsoTerracota {
-  0%, 100% {
-    transform: scale(1);
-    opacity: 1;
-  }
-
-  50% {
-    transform: scale(1.5);
-    opacity: 0.5;
-  }
-}
-
-
-/* 3. BRILLO EN LOS BOTONES */
-
-.button {
-  position: relative;
-  overflow: hidden;
-}
-
-.button::after {
-  content: "";
-  position: absolute;
-
-  top: -50%;
-  left: -100%;
-
-  width: 45%;
-  height: 200%;
-
-  background: rgba(255, 255, 255, 0.3);
-
-  transform: skewX(-25deg);
-  transition: left 0.6s ease;
-
-  pointer-events: none;
-}
-
-.button:hover::after {
-  left: 140%;
-}
-
-
-/* 4. ENTRADA ESCALONADA DE PROYECTOS */
-
-@keyframes aparecerTarjeta {
-  from {
-    opacity: 0;
-  }
-
-  to {
-    opacity: 1;
-  }
-}
-
-.project {
-  animation: aparecerTarjeta 0.8s ease both;
-}
-
-.project:nth-child(1) {
-  animation-delay: 0.1s;
-}
-
-.project:nth-child(2) {
-  animation-delay: 0.3s;
-}
-
-.project:nth-child(3) {
-  animation-delay: 0.5s;
-}
-
-
-/* 5. ENTRADA DE LAS SECCIONES LATERALES */
-
-@keyframes entrarLateral {
-  from {
-    opacity: 0;
-    transform: translateX(15px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-.sidebar__section {
-  animation: entrarLateral 0.7s ease both;
-}
-
-.sidebar__section:nth-child(1) {
-  animation-delay: 0.2s;
-}
-
-.sidebar__section:nth-child(2) {
-  animation-delay: 0.4s;
-}
-
-.sidebar__section:nth-child(3) {
-  animation-delay: 0.6s;
-}
-
-
-/* 6. MOVIMIENTO REDUCIDO */
-
-@media (prefers-reduced-motion: reduce) {
-  .hero::after,
-  .hero__eyebrow::before,
-  .project,
-  .sidebar__section {
-    animation: none !important;
-  }
-
-  .button::after {
-    display: none;
-  }
-}
-
-/* =========================================
-   FOTOGRAFÍA EN LA PRESENTACIÓN
-   ========================================= */
-
-.hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(200px, 270px);
-  align-items: center;
-  gap: 20px;
-
-  overflow: visible;
-  position: relative;
-}
-
-.hero__content {
-  min-width: 0;
-}
-
-/* Contenedor de la fotografía */
-
-.hero__portrait {
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-
-  width: 100%;
-  max-width: 270px;
-  margin: 0 auto;
-}
-
-/* Imagen transparente */
-
-.hero__photo {
-  display: block;
-
-  width: 100%;
-  max-width: 270px;
-  max-height: 380px;
-  height: auto;
-
-  object-fit: contain;
-  object-position: center bottom;
-
-  filter: drop-shadow(
-    0 10px 18px rgba(73, 53, 47, 0.12)
-  );
-}
-
-/* Eliminamos el círculo decorativo anterior */
-
-.hero::after {
-  content: none;
-  animation: none;
-}
-
-/* =========================================
-   AJUSTES PARA TABLETS
-   ========================================= */
-
-@media (max-width: 900px) {
-
-  .hero {
-    grid-template-columns: minmax(0, 1fr) minmax(150px, 210px);
-    gap: 14px;
-  }
-
-  .hero__photo {
-    max-width: 210px;
-    max-height: 320px;
-  }
-
-  .hero__title {
-    font-size: clamp(30px, 3.8vw, 38px);
-  }
-
-}
-
-/* =========================================
-   AJUSTES PARA CELULARES
-   ========================================= */
-
-@media (max-width: 650px) {
-
-  .hero {
-    grid-template-columns: 1fr;
-    gap: 18px;
-    text-align: center;
-  }
-
-  .hero__portrait {
-    grid-column: 1;
-    grid-row: 1;
-    max-width: 220px;
-    margin: 0 auto;
-  }
-
-  .hero__content {
-    grid-column: 1;
-    grid-row: 2;
-  }
-
-  .hero__photo {
-    max-width: 220px;
-    max-height: 300px;
   }
 
   .hero__description {
@@ -1354,377 +1001,55 @@ button:focus-visible {
     justify-content: center;
   }
 
+  .about,
+  .projects {
+    padding: 8px 4px;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .values__list {
+    grid-template-columns: 1fr;
+  }
+
+ .projects__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
 }
+
+  .footer {
+    margin-top: 18px;
+  }
+
+}
+
 
 /* =========================================
-   PALETA ROSE GOLD - PORTAFOLIO
-   Ajuste de identidad visual
+   22. PANTALLAS MUY PEQUEÑAS
    ========================================= */
 
-:root {
-  --color-primary: #A76E67;
-  --color-secondary: #B98279;
-  --color-terracotta-dark: #80534E;
-  --color-light: #FBF6F2;
-  --color-dark: #493632;
-  --color-text: #75635E;
-  --color-border: #EAD9D2;
-  --color-white: #FFFDFC;
+@media (max-width: 380px) {
 
-  --shadow-soft: 0 4px 14px rgba(73, 54, 50, 0.06);
-  --shadow-hover: 0 8px 20px rgba(73, 54, 50, 0.11);
-}
-
-/* Fondo y textos generales */
-
-body {
-  background-color: var(--color-light);
-  color: var(--color-text);
-}
-
-h1,
-h2,
-h3,
-h4 {
-  color: var(--color-dark);
-}
-
-strong {
-  color: var(--color-primary);
-}
-
-a {
-  color: var(--color-primary);
-}
-
-a:hover {
-  color: var(--color-terracotta-dark);
-}
-
-/* Encabezado */
-
-.header {
-  background-color: var(--color-white);
-  border-bottom: 1px solid var(--color-border);
-}
-
-.header__name,
-.header__brand h1 {
-  color: var(--color-dark);
-}
-
-.header__tagline {
-  color: #806E68;
-}
-
-/* Navegación */
-
-.nav__link {
-  color: #604743;
-}
-
-.nav__link:hover {
-  background-color: #EBD5CE;
-  color: var(--color-terracotta-dark);
-}
-
-.nav__link--active {
-  background: linear-gradient(
-    135deg,
-    var(--color-terracotta-dark),
-    var(--color-primary)
-  );
-  color: #FFFFFF;
-  box-shadow: 0 3px 8px rgba(128, 83, 78, 0.15);
-}
-
-.nav__link--active:hover {
-  background: var(--color-terracotta-dark);
-  color: #FFFFFF;
-}
-
-/* Contenedor general */
-
-.portfolio-layout {
-  background: linear-gradient(
-    135deg,
-    #FBF6F2 0%,
-    #F8F0EC 55%,
-    #F3E7E1 100%
-  );
-
-  border-color: rgba(234, 217, 210, 0.8);
-}
-
-/* Presentación */
-
-.hero {
-  background-color: #F3E7E1;
-}
-
-.hero__title {
-  color: var(--color-dark);
-}
-
-.hero__subtitle {
-  color: var(--color-primary);
-}
-
-.hero__description {
-  color: var(--color-text);
-}
-
-/* Botones */
-
-.button--primary {
-  background-color: var(--color-primary);
-  border-color: var(--color-primary);
-  color: #FFFFFF;
-}
-
-.button--primary:hover {
-  background-color: var(--color-terracotta-dark);
-  border-color: var(--color-terracotta-dark);
-  color: #FFFFFF;
-}
-
-.button--secondary {
-  background-color: var(--color-white);
-  color: var(--color-terracotta-dark);
-  border-color: var(--color-secondary);
-}
-
-.button--secondary:hover {
-  background-color: #EBD5CE;
-  color: var(--color-terracotta-dark);
-}
-
-/* Filosofía */
-
-.quote {
-  background-color: #F5EAE5;
-  border-left-color: var(--color-secondary);
-}
-
-.quote__text {
-  color: #604743;
-}
-
-.quote__author {
-  color: #806E68;
-}
-
-/* Valores */
-
-.values__item {
-  background-color: var(--color-white);
-  border-color: var(--color-border);
-}
-
-.values__item:hover {
-  background-color: #F3E7E1;
-  border-color: var(--color-secondary);
-}
-
-.values__item strong {
-  color: var(--color-terracotta-dark);
-}
-
-/* Proyectos */
-
-.projects {
-  background-color: #F5EAE5;
-}
-
-.project {
-  background-color: var(--color-white);
-  border-color: var(--color-border);
-}
-
-.project:hover {
-  border-color: var(--color-secondary);
-}
-
-.project--featured {
-  border-color: var(--color-secondary);
-}
-
-.project__category,
-.project__badge {
-  background-color: var(--color-primary);
-  color: #FFFFFF;
-}
-
-.project__title {
-  color: var(--color-dark);
-}
-
-.project__subtitle {
-  color: var(--color-terracotta-dark);
-}
-
-.project__description,
-.project__learnings li {
-  color: var(--color-text);
-}
-
-.tag {
-  background-color: #F3E3DD;
-  color: var(--color-terracotta-dark);
-}
-
-/* Habilidades y barras */
-
-.skill__name {
-  color: var(--color-dark);
-}
-
-.skill__status {
-  color: var(--color-terracotta-dark);
-}
-
-.skill__bar {
-  background-color: #EAD9D2;
-}
-
-.skill__progress {
-  background: linear-gradient(
-    90deg,
-    #A76E67,
-    #C9A77D
-  );
-}
-
-.skill__percentage {
-  color: #806E68;
-}
-
-/* Aprendizaje */
-
-.learning__item {
-  background-color: #F3E7E1;
-  color: #604743;
-}
-
-.learning__item:hover {
-  background-color: #EBD5CE;
-}
-
-/* Contacto */
-
-.contact__method-title {
-  color: var(--color-dark);
-}
-
-.contact__link {
-  color: var(--color-terracotta-dark);
-}
-
-.contact__link:hover {
-  color: var(--color-primary);
-}
-
-/* Barra lateral */
-
-.sidebar {
-  background-color: rgba(255, 253, 252, 0.9);
-  border-color: var(--color-border);
-}
-
-.sidebar__eyebrow {
-  color: var(--color-terracotta-dark);
-}
-
-.sidebar__title {
-  color: var(--color-dark);
-}
-
-/* Pie de página */
-
-.footer {
-  background-color: var(--color-dark);
-  color: #FFFFFF;
-}
-
-.footer__link {
-  color: #FFFFFF;
-}
-
-.footer__link:hover {
-  color: #EBD5CE;
-}
-
-.footer__copyright {
-  color: #E6D5CD;
-}
-
-.footer__credits {
-  color: #D9C8C0;
-}
-
-/* Respeto al movimiento reducido */
-
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    transition: none !important;
-  }
-}
-
-/* =========================================
-   MICROINTERACCIONES DE LOS BOTONES
-   ========================================= */
-
-.button {
-  transition:
-    transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
-    box-shadow 0.3s ease,
-    background-color 0.3s ease;
-}
-
-/* Movimiento al pasar el cursor */
-
-@media (hover: hover) {
-
-  .button:hover {
-    transform: translateY(-4px) scale(1.02);
-    box-shadow: 0 9px 18px rgba(73, 54, 50, 0.16);
+  .portfolio-layout {
+    padding: 12px;
   }
 
-  .button--primary:hover {
-    box-shadow: 0 10px 20px rgba(167, 110, 103, 0.25);
+  .hero__title {
+    font-size: 30px;
   }
 
-  .button--secondary:hover {
-    background-color: #EBD5CE;
+  .hero__photo {
+    max-width: 190px;
+    height: 270px;
   }
 
-}
-
-/* Efecto al hacer clic */
-
-.button:active {
-  transform: translateY(0) scale(0.97);
-  box-shadow: var(--shadow-soft);
-}
-
-/* Accesibilidad */
-
-.button:focus-visible {
-  outline: 3px solid var(--color-secondary);
-  outline-offset: 3px;
-}
-
-/* Respetar movimiento reducido */
-
-@media (prefers-reduced-motion: reduce) {
   .button {
-    transition: none;
+    padding: 9px 13px;
+    font-size: 13px;
   }
 
-  .button:hover,
-  .button:active {
-    transform: none;
-  }
 }
